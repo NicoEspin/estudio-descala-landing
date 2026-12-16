@@ -1,0 +1,20 @@
+{
+  "errors": [],
+  "chromium": {
+    "author": "Marcelo Pavolosky",
+    "overflow": false,
+    "swipe": {
+      "before": "04",
+      "after": "05"
+    },
+    "vertical": {
+      "scrolled": true,
+      "indexUnchanged": true
+    },
+    "wrap": "05"
+  },
+  "webkit": {
+    "author": "Marcelo Pavolosky",
+    "overflow": false
+  }
+}

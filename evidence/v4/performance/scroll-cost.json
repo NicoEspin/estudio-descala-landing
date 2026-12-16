@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-16T13:31:10.253Z",
+  "conditions": "Chromium headless, desktop 1440×900, no CPU throttle; forward 60 steps/65ms and reverse 30 steps/45ms. Laboratory intervals, not physical-display FPS.",
+  "count": 1098,
+  "p50": 5.599999999999454,
+  "p95": 5.600000000000364,
+  "over50": 1,
+  "longTasks": [],
+  "cost": {
+    "Paint": {
+      "count": 1252,
+      "totalMs": 168.58100000000016,
+      "maxMs": 0.545
+    },
+    "Layout": {
+      "count": 474,
+      "totalMs": 106.81800000000051,
+      "maxMs": 1.082
+    },
+    "UpdateLayoutTree": {
+      "count": 1108,
+      "totalMs": 126.24599999999994,
+      "maxMs": 0.591
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "url": "http://127.0.0.1:3001/",
+  "date": "2026-12-15T19:48:22.201Z",
+  "runs": [
+    {
+      "run": 1,
+      "performance": 94,
+      "accessibility": 100,
+      "seo": 66,
+      "lcp": 3086.2353999999996,
+      "cls": 0,
+      "tbt": 83.88229999999999,
+      "fcp": 911.2354,
+      "bytes": 664174,
+      "environment": {
+        "networkUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+        "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+        "benchmarkIndex": 2511.5,
+        "credits": {
+          "axe-core": "4.14.1"
+        }
+      },
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "run": 2,
+      "performance": 95,
+      "accessibility": 100,
+      "seo": 66,
+      "lcp": 2860.7527,
+      "cls": 0,
+      "tbt": 61.5,
+      "fcp": 1017.37635,
+      "bytes": 664174,
+      "environment": {
+        "networkUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+        "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+        "benchmarkIndex": 2751.5,
+        "credits": {
+          "axe-core": "4.14.1"
+        }
+      },
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    },
+    {
+      "run": 3,
+      "performance": 95,
+      "accessibility": 100,
+      "seo": 66,
+      "lcp": 2933.9975999999997,
+      "cls": 0,
+      "tbt": 44.5,
+      "fcp": 908.9975999999999,
+      "bytes": 664174,
+      "environment": {
+        "networkUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+        "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+        "benchmarkIndex": 2823,
+        "credits": {
+          "axe-core": "4.14.1"
+        }
+      },
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      }
+    }
+  ]
+}

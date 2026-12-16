@@ -1,0 +1,597 @@
+{
+  "base": "http://localhost:3001",
+  "date": "2026-12-16T00:22:06.747Z",
+  "results": [
+    {
+      "name": "Desktop journey enhanced",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "fine": true
+      }
+    },
+    {
+      "name": "Five stages",
+      "pass": true
+    },
+    {
+      "name": "Photograph visible from load",
+      "pass": true
+    },
+    {
+      "name": "Journey state 0",
+      "pass": true
+    },
+    {
+      "name": "Journey state 0.25",
+      "pass": true
+    },
+    {
+      "name": "Journey state 0.5",
+      "pass": true
+    },
+    {
+      "name": "Journey state 0.75",
+      "pass": true
+    },
+    {
+      "name": "Journey state 1",
+      "pass": true
+    },
+    {
+      "name": "Journey state 0.75",
+      "pass": true
+    },
+    {
+      "name": "Journey state 0.5",
+      "pass": true
+    },
+    {
+      "name": "Journey state 0.25",
+      "pass": true
+    },
+    {
+      "name": "Journey state 0",
+      "pass": true
+    },
+    {
+      "name": "Manual journey 4",
+      "pass": true
+    },
+    {
+      "name": "Manual journey 0",
+      "pass": true
+    },
+    {
+      "name": "Manual journey 3",
+      "pass": true
+    },
+    {
+      "name": "Direct material anchor",
+      "pass": true
+    },
+    {
+      "name": "Gallery expands",
+      "pass": true
+    },
+    {
+      "name": "Gallery rapid interruption settles",
+      "pass": true
+    },
+    {
+      "name": "Reduce during reframe",
+      "pass": true
+    },
+    {
+      "name": "Reduced journey in flow",
+      "pass": true
+    },
+    {
+      "name": "Five reduced visuals visible",
+      "pass": true
+    },
+    {
+      "name": "Reduced reframe immediate",
+      "pass": true
+    },
+    {
+      "name": "Motion can be restored",
+      "pass": true
+    },
+    {
+      "name": "Overflow 320",
+      "pass": true,
+      "detail": {
+        "width": 320,
+        "client": 320,
+        "scroll": 305
+      }
+    },
+    {
+      "name": "Overflow 320 proyectos",
+      "pass": true,
+      "detail": {
+        "client": 320,
+        "scroll": 305
+      }
+    },
+    {
+      "name": "Overflow 320 recorrido",
+      "pass": true,
+      "detail": {
+        "client": 320,
+        "scroll": 305
+      }
+    },
+    {
+      "name": "Overflow 320 contacto",
+      "pass": true,
+      "detail": {
+        "client": 320,
+        "scroll": 305
+      }
+    },
+    {
+      "name": "Overflow 360",
+      "pass": true,
+      "detail": {
+        "width": 360,
+        "client": 360,
+        "scroll": 345
+      }
+    },
+    {
+      "name": "Overflow 360 proyectos",
+      "pass": true,
+      "detail": {
+        "client": 360,
+        "scroll": 345
+      }
+    },
+    {
+      "name": "Overflow 360 recorrido",
+      "pass": true,
+      "detail": {
+        "client": 360,
+        "scroll": 345
+      }
+    },
+    {
+      "name": "Overflow 360 contacto",
+      "pass": true,
+      "detail": {
+        "client": 360,
+        "scroll": 345
+      }
+    },
+    {
+      "name": "Overflow 390",
+      "pass": true,
+      "detail": {
+        "width": 390,
+        "client": 390,
+        "scroll": 375
+      }
+    },
+    {
+      "name": "Overflow 390 proyectos",
+      "pass": true,
+      "detail": {
+        "client": 390,
+        "scroll": 375
+      }
+    },
+    {
+      "name": "Overflow 390 recorrido",
+      "pass": true,
+      "detail": {
+        "client": 390,
+        "scroll": 375
+      }
+    },
+    {
+      "name": "Overflow 390 contacto",
+      "pass": true,
+      "detail": {
+        "client": 390,
+        "scroll": 375
+      }
+    },
+    {
+      "name": "Overflow 430",
+      "pass": true,
+      "detail": {
+        "width": 430,
+        "client": 430,
+        "scroll": 415
+      }
+    },
+    {
+      "name": "Overflow 430 proyectos",
+      "pass": true,
+      "detail": {
+        "client": 430,
+        "scroll": 415
+      }
+    },
+    {
+      "name": "Overflow 430 recorrido",
+      "pass": true,
+      "detail": {
+        "client": 430,
+        "scroll": 415
+      }
+    },
+    {
+      "name": "Overflow 430 contacto",
+      "pass": true,
+      "detail": {
+        "client": 430,
+        "scroll": 415
+      }
+    },
+    {
+      "name": "Overflow 700",
+      "pass": true,
+      "detail": {
+        "width": 700,
+        "client": 700,
+        "scroll": 685
+      }
+    },
+    {
+      "name": "Overflow 700 proyectos",
+      "pass": true,
+      "detail": {
+        "client": 700,
+        "scroll": 685
+      }
+    },
+    {
+      "name": "Overflow 700 recorrido",
+      "pass": true,
+      "detail": {
+        "client": 700,
+        "scroll": 685
+      }
+    },
+    {
+      "name": "Overflow 700 contacto",
+      "pass": true,
+      "detail": {
+        "client": 700,
+        "scroll": 685
+      }
+    },
+    {
+      "name": "Overflow 768",
+      "pass": true,
+      "detail": {
+        "width": 768,
+        "client": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "Overflow 768 proyectos",
+      "pass": true,
+      "detail": {
+        "client": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "Overflow 768 recorrido",
+      "pass": true,
+      "detail": {
+        "client": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "Overflow 768 contacto",
+      "pass": true,
+      "detail": {
+        "client": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "Overflow 900",
+      "pass": true,
+      "detail": {
+        "width": 900,
+        "client": 900,
+        "scroll": 885
+      }
+    },
+    {
+      "name": "Overflow 900 proyectos",
+      "pass": true,
+      "detail": {
+        "client": 900,
+        "scroll": 885
+      }
+    },
+    {
+      "name": "Overflow 900 recorrido",
+      "pass": true,
+      "detail": {
+        "client": 900,
+        "scroll": 885
+      }
+    },
+    {
+      "name": "Overflow 900 contacto",
+      "pass": true,
+      "detail": {
+        "client": 900,
+        "scroll": 885
+      }
+    },
+    {
+      "name": "Overflow 1024",
+      "pass": true,
+      "detail": {
+        "width": 1024,
+        "client": 1024,
+        "scroll": 1009
+      }
+    },
+    {
+      "name": "Overflow 1024 proyectos",
+      "pass": true,
+      "detail": {
+        "client": 1024,
+        "scroll": 1009
+      }
+    },
+    {
+      "name": "Overflow 1024 recorrido",
+      "pass": true,
+      "detail": {
+        "client": 1024,
+        "scroll": 1009
+      }
+    },
+    {
+      "name": "Overflow 1024 contacto",
+      "pass": true,
+      "detail": {
+        "client": 1024,
+        "scroll": 1009
+      }
+    },
+    {
+      "name": "Overflow 1440",
+      "pass": true,
+      "detail": {
+        "width": 1440,
+        "client": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "Overflow 1440 proyectos",
+      "pass": true,
+      "detail": {
+        "client": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "Overflow 1440 recorrido",
+      "pass": true,
+      "detail": {
+        "client": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "Overflow 1440 contacto",
+      "pass": true,
+      "detail": {
+        "client": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "Overflow 1920",
+      "pass": true,
+      "detail": {
+        "width": 1920,
+        "client": 1920,
+        "scroll": 1905
+      }
+    },
+    {
+      "name": "Overflow 1920 proyectos",
+      "pass": true,
+      "detail": {
+        "client": 1920,
+        "scroll": 1905
+      }
+    },
+    {
+      "name": "Overflow 1920 recorrido",
+      "pass": true,
+      "detail": {
+        "client": 1920,
+        "scroll": 1905
+      }
+    },
+    {
+      "name": "Overflow 1920 contacto",
+      "pass": true,
+      "detail": {
+        "client": 1920,
+        "scroll": 1905
+      }
+    },
+    {
+      "name": "Modal opens and locks scroll",
+      "pass": true
+    },
+    {
+      "name": "Focus contained 0",
+      "pass": true
+    },
+    {
+      "name": "Focus contained 1",
+      "pass": true
+    },
+    {
+      "name": "Focus contained 2",
+      "pass": true
+    },
+    {
+      "name": "Focus contained 3",
+      "pass": true
+    },
+    {
+      "name": "Focus contained 4",
+      "pass": true
+    },
+    {
+      "name": "Focus contained 5",
+      "pass": true
+    },
+    {
+      "name": "Focus contained 6",
+      "pass": true
+    },
+    {
+      "name": "Focus contained 7",
+      "pass": true
+    },
+    {
+      "name": "Focus contained 8",
+      "pass": true
+    },
+    {
+      "name": "Focus contained 9",
+      "pass": true
+    },
+    {
+      "name": "Focus contained 10",
+      "pass": true
+    },
+    {
+      "name": "Focus contained 11",
+      "pass": true
+    },
+    {
+      "name": "Escape restores focus",
+      "pass": true
+    },
+    {
+      "name": "Escape restores scroll",
+      "pass": true
+    },
+    {
+      "name": "Menu anchor focuses contact",
+      "pass": true
+    },
+    {
+      "name": "Preview local and honest",
+      "pass": true
+    },
+    {
+      "name": "Context in preview",
+      "pass": true
+    },
+    {
+      "name": "Clear contact context",
+      "pass": true
+    },
+    {
+      "name": "Direct project casa-entre-sierras",
+      "pass": true
+    },
+    {
+      "name": "Project width casa-entre-sierras",
+      "pass": true
+    },
+    {
+      "name": "Direct project patio-de-luz",
+      "pass": true
+    },
+    {
+      "name": "Project width patio-de-luz",
+      "pass": true
+    },
+    {
+      "name": "Direct project casa-del-horizonte",
+      "pass": true
+    },
+    {
+      "name": "Project width casa-del-horizonte",
+      "pass": true
+    },
+    {
+      "name": "Back returns to gallery",
+      "pass": true
+    },
+    {
+      "name": "Low height / reflow {\"width\":1024,\"height\":600}",
+      "pass": true
+    },
+    {
+      "name": "Journey available {\"width\":1024,\"height\":600}",
+      "pass": true
+    },
+    {
+      "name": "Low height / reflow {\"width\":844,\"height\":390}",
+      "pass": true
+    },
+    {
+      "name": "Journey available {\"width\":844,\"height\":390}",
+      "pass": true
+    },
+    {
+      "name": "Low height / reflow {\"width\":720,\"height\":900}",
+      "pass": true
+    },
+    {
+      "name": "Journey available {\"width\":720,\"height\":900}",
+      "pass": true
+    },
+    {
+      "name": "No JS five stages",
+      "pass": true
+    },
+    {
+      "name": "No JS essential links",
+      "pass": true
+    },
+    {
+      "name": "Media failure preserves content",
+      "pass": true
+    },
+    {
+      "name": "Noindex preserved",
+      "pass": true
+    },
+    {
+      "name": "No submissions",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "No page errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "firefox availability",
+      "available": false,
+      "detail": "browserType.launch: Executable doesn't exist at C:\\Users\\nikoe\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe"
+    },
+    {
+      "name": "webkit availability",
+      "available": false,
+      "detail": "browserType.launch: Executable doesn't exist at C:\\Users\\nikoe\\AppData\\Local\\ms-playwright\\webkit-2405\\Playwright.exe"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,24 @@
+{
+  "docs": 12,
+  "links": 57,
+  "issues": [],
+  "verification": 103,
+  "browsers": [
+    {
+      "name": "chromium",
+      "passed": 77,
+      "failed": []
+    },
+    {
+      "name": "firefox",
+      "passed": 77,
+      "failed": []
+    },
+    {
+      "name": "webkit",
+      "passed": 77,
+      "failed": []
+    }
+  ],
+  "captureErrors": []
+}

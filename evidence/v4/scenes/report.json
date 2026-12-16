@@ -1,0 +1,975 @@
+{
+  "gallery": [
+    {
+      "width": 1440,
+      "i": 0,
+      "t": 0,
+      "mask": "inset(0% 0% 0% 12%)",
+      "depth": "matrix(1, 0, 0, 1, 0, 95)"
+    },
+    {
+      "width": 1440,
+      "i": 0,
+      "t": 0.1,
+      "mask": "inset(0% 0% 0% 6.5818%)",
+      "depth": "matrix(1, 0, 0, 1, 0, 95)"
+    },
+    {
+      "width": 1440,
+      "i": 0,
+      "t": 0.25,
+      "mask": "inset(0% 0% 0% 1.9577%)",
+      "depth": "matrix(1, 0, 0, 1, 0, 94.2627)"
+    },
+    {
+      "width": 1440,
+      "i": 0,
+      "t": 0.4,
+      "mask": "inset(0% 0% 0% 0.2441%)",
+      "depth": "matrix(1, 0, 0, 1, 0, 83.3161)"
+    },
+    {
+      "width": 1440,
+      "i": 0,
+      "t": 0.5,
+      "mask": "inset(0% 0% 0% 0.0092%)",
+      "depth": "matrix(1, 0, 0, 1, 0, 62.9817)"
+    },
+    {
+      "width": 1440,
+      "i": 0,
+      "t": 0.6,
+      "mask": "inset(0%)",
+      "depth": "matrix(1, 0, 0, 1, 0, 28.1405)"
+    },
+    {
+      "width": 1440,
+      "i": 0,
+      "t": 0.75,
+      "mask": "inset(0%)",
+      "depth": "matrix(1, 0, 0, 1, 0, -8.2716)"
+    },
+    {
+      "width": 1440,
+      "i": 0,
+      "t": 0.9,
+      "mask": "inset(0%)",
+      "depth": "matrix(1, 0, 0, 1, 0, -19.2399)"
+    },
+    {
+      "width": 1440,
+      "i": 0,
+      "t": 1,
+      "mask": "inset(0%)",
+      "depth": "matrix(1, 0, 0, 1, 0, -20)"
+    },
+    {
+      "width": 1440,
+      "i": 1,
+      "t": 0,
+      "mask": "inset(12% 0% 0%)",
+      "depth": "matrix(1, 0, 0, 1, 0, -70)"
+    },
+    {
+      "width": 1440,
+      "i": 1,
+      "t": 0.1,
+      "mask": "inset(6.5818% 0% 0%)",
+      "depth": "matrix(1, 0, 0, 1, 0, -70)"
+    },
+    {
+      "width": 1440,
+      "i": 1,
+      "t": 0.25,
+      "mask": "inset(1.944% 0% 0%)",
+      "depth": "matrix(1, 0, 0, 1, 0, -69.3125)"
+    },
+    {
+      "width": 1440,
+      "i": 1,
+      "t": 0.4,
+      "mask": "inset(0.2441% 0% 0%)",
+      "depth": "matrix(1, 0, 0, 1, 0, -59.3321)"
+    },
+    {
+      "width": 1440,
+      "i": 1,
+      "t": 0.5,
+      "mask": "inset(0.0092% 0% 0%)",
+      "depth": "matrix(1, 0, 0, 1, 0, -40.7659)"
+    },
+    {
+      "width": 1440,
+      "i": 1,
+      "t": 0.6,
+      "mask": "inset(0%)",
+      "depth": "matrix(1, 0, 0, 1, 0, -8.7233)"
+    },
+    {
+      "width": 1440,
+      "i": 1,
+      "t": 0.75,
+      "mask": "inset(0%)",
+      "depth": "matrix(1, 0, 0, 1, 0, 24.2915)"
+    },
+    {
+      "width": 1440,
+      "i": 1,
+      "t": 0.9,
+      "mask": "inset(0%)",
+      "depth": "matrix(1, 0, 0, 1, 0, 34.3204)"
+    },
+    {
+      "width": 1440,
+      "i": 1,
+      "t": 1,
+      "mask": "inset(0%)",
+      "depth": "matrix(1, 0, 0, 1, 0, 35)"
+    },
+    {
+      "width": 1440,
+      "i": 2,
+      "t": 0,
+      "mask": "inset(0% 14% 0% 0%)",
+      "depth": "matrix(1, 0, 0, 1, 28, 95)"
+    },
+    {
+      "width": 1440,
+      "i": 2,
+      "t": 0.1,
+      "mask": "inset(0% 7.6464% 0% 0%)",
+      "depth": "matrix(1, 0, 0, 1, 28, 95)"
+    },
+    {
+      "width": 1440,
+      "i": 2,
+      "t": 0.25,
+      "mask": "inset(0% 2.272% 0% 0%)",
+      "depth": "matrix(1, 0, 0, 1, 27.8176, 94.251)"
+    },
+    {
+      "width": 1440,
+      "i": 2,
+      "t": 0.4,
+      "mask": "inset(0% 0.2864% 0% 0%)",
+      "depth": "matrix(1, 0, 0, 1, 25.1648, 83.3554)"
+    },
+    {
+      "width": 1440,
+      "i": 2,
+      "t": 0.5,
+      "mask": "inset(0% 0.0105% 0% 0%)",
+      "depth": "matrix(1, 0, 0, 1, 20.1807, 62.8852)"
+    },
+    {
+      "width": 1440,
+      "i": 2,
+      "t": 0.6,
+      "mask": "inset(0%)",
+      "depth": "matrix(1, 0, 0, 1, 11.6965, 28.0392)"
+    },
+    {
+      "width": 1440,
+      "i": 2,
+      "t": 0.75,
+      "mask": "inset(0%)",
+      "depth": "matrix(1, 0, 0, 1, 2.8737, -8.1975)"
+    },
+    {
+      "width": 1440,
+      "i": 2,
+      "t": 0.9,
+      "mask": "inset(0%)",
+      "depth": "matrix(1, 0, 0, 1, 0.1847, -19.2415)"
+    },
+    {
+      "width": 1440,
+      "i": 2,
+      "t": 1,
+      "mask": "inset(0%)",
+      "depth": "matrix(1, 0, 0, 1, 0, -20)"
+    },
+    {
+      "width": 390,
+      "i": 0,
+      "t": 0,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 0,
+      "t": 0.1,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 0,
+      "t": 0.25,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 0,
+      "t": 0.4,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 0,
+      "t": 0.5,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 0,
+      "t": 0.6,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 0,
+      "t": 0.75,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 0,
+      "t": 0.9,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 0,
+      "t": 1,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 1,
+      "t": 0,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 1,
+      "t": 0.1,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 1,
+      "t": 0.25,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 1,
+      "t": 0.4,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 1,
+      "t": 0.5,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 1,
+      "t": 0.6,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 1,
+      "t": 0.75,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 1,
+      "t": 0.9,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 1,
+      "t": 1,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 2,
+      "t": 0,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 2,
+      "t": 0.1,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 2,
+      "t": 0.25,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 2,
+      "t": 0.4,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 2,
+      "t": 0.5,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 2,
+      "t": 0.6,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 2,
+      "t": 0.75,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 2,
+      "t": 0.9,
+      "mask": "none",
+      "depth": "none"
+    },
+    {
+      "width": 390,
+      "i": 2,
+      "t": 1,
+      "mask": "none",
+      "depth": "none"
+    }
+  ],
+  "resources": [
+    {
+      "width": 1440,
+      "initial": [
+        {
+          "url": "http://localhost:3004/_next/static/media/manrope-s.p.3mbsihvb8fg7z.woff2",
+          "bytes": 24832,
+          "body": 24532,
+          "type": "link"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/pavilion-1280.webp",
+          "bytes": 223546,
+          "body": 223246,
+          "type": "link"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/3rzs9hd13_rfy.css",
+          "bytes": 15082,
+          "body": 14782,
+          "type": "link"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/0801afw4qqkrb.js",
+          "bytes": 2325,
+          "body": 2025,
+          "type": "link"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/2opt-wk4bva_m.js",
+          "bytes": 8006,
+          "body": 7706,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/20-xn0vyiorua.js",
+          "bytes": 46735,
+          "body": 46435,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/40lz-7ihyfdiv.js",
+          "bytes": 71977,
+          "body": 71677,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/1hi138kbajlko.js",
+          "bytes": 3808,
+          "body": 3508,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/1on34pkuxtz1v.js",
+          "bytes": 6203,
+          "body": 5903,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "bytes": 4205,
+          "body": 3905,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/1hy79b21_txd8.js",
+          "bytes": 55877,
+          "body": 55577,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/media/instrument-s.3_vslfxq_--4i.woff2",
+          "bytes": 21332,
+          "body": 21032,
+          "type": "css"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/material-480.webp",
+          "bytes": 58576,
+          "body": 58276,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/icon.svg",
+          "bytes": 928,
+          "body": 628,
+          "type": "other"
+        },
+        {
+          "url": "http://localhost:3004/icon-light-32x32.png",
+          "bytes": 866,
+          "body": 566,
+          "type": "other"
+        },
+        {
+          "url": "http://localhost:3004/?_rsc=5CB68i4pnAekjehf",
+          "bytes": 526,
+          "body": 226,
+          "type": "fetch"
+        },
+        {
+          "url": "http://localhost:3004/?_rsc=8nTjltbQWvg6NcbE",
+          "bytes": 9553,
+          "body": 9253,
+          "type": "fetch"
+        }
+      ],
+      "interacted": [
+        {
+          "url": "http://localhost:3004/_next/static/media/manrope-s.p.3mbsihvb8fg7z.woff2",
+          "bytes": 24832,
+          "body": 24532,
+          "type": "link"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/pavilion-1280.webp",
+          "bytes": 223546,
+          "body": 223246,
+          "type": "link"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/3rzs9hd13_rfy.css",
+          "bytes": 15082,
+          "body": 14782,
+          "type": "link"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/0801afw4qqkrb.js",
+          "bytes": 2325,
+          "body": 2025,
+          "type": "link"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/2opt-wk4bva_m.js",
+          "bytes": 8006,
+          "body": 7706,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/20-xn0vyiorua.js",
+          "bytes": 46735,
+          "body": 46435,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/40lz-7ihyfdiv.js",
+          "bytes": 71977,
+          "body": 71677,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/1hi138kbajlko.js",
+          "bytes": 3808,
+          "body": 3508,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/1on34pkuxtz1v.js",
+          "bytes": 6203,
+          "body": 5903,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "bytes": 4205,
+          "body": 3905,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/1hy79b21_txd8.js",
+          "bytes": 55877,
+          "body": 55577,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/media/instrument-s.3_vslfxq_--4i.woff2",
+          "bytes": 21332,
+          "body": 21032,
+          "type": "css"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/material-480.webp",
+          "bytes": 58576,
+          "body": 58276,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/icon.svg",
+          "bytes": 928,
+          "body": 628,
+          "type": "other"
+        },
+        {
+          "url": "http://localhost:3004/icon-light-32x32.png",
+          "bytes": 866,
+          "body": 566,
+          "type": "other"
+        },
+        {
+          "url": "http://localhost:3004/?_rsc=5CB68i4pnAekjehf",
+          "bytes": 526,
+          "body": 226,
+          "type": "fetch"
+        },
+        {
+          "url": "http://localhost:3004/?_rsc=8nTjltbQWvg6NcbE",
+          "bytes": 9553,
+          "body": 9253,
+          "type": "fetch"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/interior-640.webp",
+          "bytes": 54756,
+          "body": 54456,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/patio-1280.webp",
+          "bytes": 92084,
+          "body": 91784,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/horizonte-1280.webp",
+          "bytes": 213398,
+          "body": 213098,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/worktable-640.webp",
+          "bytes": 50020,
+          "body": 49720,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/0nahopa84s943.js",
+          "bytes": 9528,
+          "body": 9228,
+          "type": "script"
+        }
+      ],
+      "extra": [
+        {
+          "url": "http://localhost:3004/images/v2/interior-640.webp",
+          "bytes": 54756,
+          "body": 54456,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/patio-1280.webp",
+          "bytes": 92084,
+          "body": 91784,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/horizonte-1280.webp",
+          "bytes": 213398,
+          "body": 213098,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/worktable-640.webp",
+          "bytes": 50020,
+          "body": 49720,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/0nahopa84s943.js",
+          "bytes": 9528,
+          "body": 9228,
+          "type": "script"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "initial": [
+        {
+          "url": "http://localhost:3004/_next/static/media/manrope-s.p.3mbsihvb8fg7z.woff2",
+          "bytes": 24832,
+          "body": 24532,
+          "type": "link"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/pavilion-480.webp",
+          "bytes": 30712,
+          "body": 30412,
+          "type": "link"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/3rzs9hd13_rfy.css",
+          "bytes": 15082,
+          "body": 14782,
+          "type": "link"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/0801afw4qqkrb.js",
+          "bytes": 2325,
+          "body": 2025,
+          "type": "link"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/2opt-wk4bva_m.js",
+          "bytes": 8006,
+          "body": 7706,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/20-xn0vyiorua.js",
+          "bytes": 46735,
+          "body": 46435,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/40lz-7ihyfdiv.js",
+          "bytes": 71977,
+          "body": 71677,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "bytes": 4205,
+          "body": 3905,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/1hi138kbajlko.js",
+          "bytes": 3808,
+          "body": 3508,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/1on34pkuxtz1v.js",
+          "bytes": 6203,
+          "body": 5903,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/1hy79b21_txd8.js",
+          "bytes": 55877,
+          "body": 55577,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/media/instrument-s.3_vslfxq_--4i.woff2",
+          "bytes": 21332,
+          "body": 21032,
+          "type": "css"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/material-320.webp",
+          "bytes": 26668,
+          "body": 26368,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/icon.svg",
+          "bytes": 928,
+          "body": 628,
+          "type": "other"
+        },
+        {
+          "url": "http://localhost:3004/icon-light-32x32.png",
+          "bytes": 866,
+          "body": 566,
+          "type": "other"
+        },
+        {
+          "url": "http://localhost:3004/?_rsc=5CB68i4pnAekjehf",
+          "bytes": 526,
+          "body": 226,
+          "type": "fetch"
+        },
+        {
+          "url": "http://localhost:3004/?_rsc=8nTjltbQWvg6NcbE",
+          "bytes": 9553,
+          "body": 9253,
+          "type": "fetch"
+        }
+      ],
+      "interacted": [
+        {
+          "url": "http://localhost:3004/_next/static/media/manrope-s.p.3mbsihvb8fg7z.woff2",
+          "bytes": 24832,
+          "body": 24532,
+          "type": "link"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/pavilion-480.webp",
+          "bytes": 30712,
+          "body": 30412,
+          "type": "link"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/3rzs9hd13_rfy.css",
+          "bytes": 15082,
+          "body": 14782,
+          "type": "link"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/0801afw4qqkrb.js",
+          "bytes": 2325,
+          "body": 2025,
+          "type": "link"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/2opt-wk4bva_m.js",
+          "bytes": 8006,
+          "body": 7706,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/20-xn0vyiorua.js",
+          "bytes": 46735,
+          "body": 46435,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/40lz-7ihyfdiv.js",
+          "bytes": 71977,
+          "body": 71677,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "bytes": 4205,
+          "body": 3905,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/1hi138kbajlko.js",
+          "bytes": 3808,
+          "body": 3508,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/1on34pkuxtz1v.js",
+          "bytes": 6203,
+          "body": 5903,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/1hy79b21_txd8.js",
+          "bytes": 55877,
+          "body": 55577,
+          "type": "script"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/media/instrument-s.3_vslfxq_--4i.woff2",
+          "bytes": 21332,
+          "body": 21032,
+          "type": "css"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/material-320.webp",
+          "bytes": 26668,
+          "body": 26368,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/icon.svg",
+          "bytes": 928,
+          "body": 628,
+          "type": "other"
+        },
+        {
+          "url": "http://localhost:3004/icon-light-32x32.png",
+          "bytes": 866,
+          "body": 566,
+          "type": "other"
+        },
+        {
+          "url": "http://localhost:3004/?_rsc=5CB68i4pnAekjehf",
+          "bytes": 526,
+          "body": 226,
+          "type": "fetch"
+        },
+        {
+          "url": "http://localhost:3004/?_rsc=8nTjltbQWvg6NcbE",
+          "bytes": 9553,
+          "body": 9253,
+          "type": "fetch"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/interior-320.webp",
+          "bytes": 15384,
+          "body": 15084,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/patio-480.webp",
+          "bytes": 32422,
+          "body": 32122,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/horizonte-480.webp",
+          "bytes": 34496,
+          "body": 34196,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/worktable-480.webp",
+          "bytes": 30530,
+          "body": 30230,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/0nahopa84s943.js",
+          "bytes": 9528,
+          "body": 9228,
+          "type": "script"
+        }
+      ],
+      "extra": [
+        {
+          "url": "http://localhost:3004/images/v2/interior-320.webp",
+          "bytes": 15384,
+          "body": 15084,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/patio-480.webp",
+          "bytes": 32422,
+          "body": 32122,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/horizonte-480.webp",
+          "bytes": 34496,
+          "body": 34196,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/images/v2/worktable-480.webp",
+          "bytes": 30530,
+          "body": 30230,
+          "type": "img"
+        },
+        {
+          "url": "http://localhost:3004/_next/static/chunks/0nahopa84s943.js",
+          "bytes": 9528,
+          "body": 9228,
+          "type": "script"
+        }
+      ]
+    }
+  ],
+  "lifecycle": [
+    {
+      "round": 0,
+      "documents": 1,
+      "nodes": 1135,
+      "jsEventListeners": 426
+    },
+    {
+      "round": 1,
+      "documents": 1,
+      "nodes": 1135,
+      "jsEventListeners": 429
+    },
+    {
+      "round": 2,
+      "documents": 1,
+      "nodes": 1135,
+      "jsEventListeners": 429
+    },
+    {
+      "round": 3,
+      "documents": 1,
+      "nodes": 1135,
+      "jsEventListeners": 429
+    },
+    {
+      "round": 4,
+      "documents": 1,
+      "nodes": 1135,
+      "jsEventListeners": 429
+    },
+    {
+      "round": 5,
+      "documents": 1,
+      "nodes": 1135,
+      "jsEventListeners": 429
+    },
+    {
+      "round": 6,
+      "documents": 1,
+      "nodes": 1135,
+      "jsEventListeners": 429
+    }
+  ],
+  "errors": []
+}

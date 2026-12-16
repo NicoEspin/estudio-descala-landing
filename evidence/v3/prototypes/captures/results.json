@@ -1,0 +1,282 @@
+[
+  {
+    "name": "hero-a",
+    "width": 1440,
+    "errors": [],
+    "canvas": 0,
+    "overflow": false,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:3002/media/pavilion-1280.webp",
+        "bytes": 223546
+      },
+      {
+        "name": "http://127.0.0.1:3002/assets/fonts/manrope.woff2",
+        "bytes": 24832
+      },
+      {
+        "name": "http://127.0.0.1:3002/favicon.ico",
+        "bytes": 309
+      }
+    ]
+  },
+  {
+    "name": "hero-a",
+    "width": 390,
+    "errors": [],
+    "canvas": 0,
+    "overflow": false,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:3002/media/pavilion-1280.webp",
+        "bytes": 223546
+      },
+      {
+        "name": "http://127.0.0.1:3002/assets/fonts/manrope.woff2",
+        "bytes": 24832
+      }
+    ]
+  },
+  {
+    "name": "hero-b",
+    "width": 1440,
+    "errors": [],
+    "canvas": 0,
+    "overflow": false,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:3002/media/pavilion-1280.webp",
+        "bytes": 223546
+      },
+      {
+        "name": "http://127.0.0.1:3002/assets/fonts/manrope.woff2",
+        "bytes": 24832
+      }
+    ]
+  },
+  {
+    "name": "hero-b",
+    "width": 390,
+    "errors": [],
+    "canvas": 0,
+    "overflow": false,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:3002/media/pavilion-1280.webp",
+        "bytes": 223546
+      },
+      {
+        "name": "http://127.0.0.1:3002/assets/fonts/manrope.woff2",
+        "bytes": 24832
+      }
+    ]
+  },
+  {
+    "name": "gallery-a",
+    "width": 1440,
+    "errors": [],
+    "canvas": 0,
+    "overflow": false,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:3002/media/pavilion-960.webp",
+        "bytes": 128356
+      },
+      {
+        "name": "http://127.0.0.1:3002/media/patio-960.webp",
+        "bytes": 92084
+      },
+      {
+        "name": "http://127.0.0.1:3002/media/horizonte-960.webp",
+        "bytes": 130314
+      },
+      {
+        "name": "http://127.0.0.1:3002/assets/fonts/manrope.woff2",
+        "bytes": 24832
+      }
+    ]
+  },
+  {
+    "name": "gallery-a",
+    "width": 390,
+    "errors": [],
+    "canvas": 0,
+    "overflow": false,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:3002/media/pavilion-960.webp",
+        "bytes": 128356
+      },
+      {
+        "name": "http://127.0.0.1:3002/media/patio-960.webp",
+        "bytes": 92084
+      },
+      {
+        "name": "http://127.0.0.1:3002/media/horizonte-960.webp",
+        "bytes": 130314
+      },
+      {
+        "name": "http://127.0.0.1:3002/assets/fonts/manrope.woff2",
+        "bytes": 24832
+      }
+    ]
+  },
+  {
+    "name": "gallery-b",
+    "width": 1440,
+    "errors": [],
+    "canvas": 0,
+    "overflow": false,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:3002/media/pavilion-960.webp",
+        "bytes": 128356
+      },
+      {
+        "name": "http://127.0.0.1:3002/media/patio-960.webp",
+        "bytes": 92084
+      },
+      {
+        "name": "http://127.0.0.1:3002/media/horizonte-960.webp",
+        "bytes": 130314
+      },
+      {
+        "name": "http://127.0.0.1:3002/assets/fonts/manrope.woff2",
+        "bytes": 24832
+      },
+      {
+        "name": "http://127.0.0.1:3002/media/material-960.webp",
+        "bytes": 205542
+      }
+    ]
+  },
+  {
+    "name": "gallery-b",
+    "width": 390,
+    "errors": [],
+    "canvas": 0,
+    "overflow": false,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:3002/media/pavilion-960.webp",
+        "bytes": 128356
+      },
+      {
+        "name": "http://127.0.0.1:3002/media/patio-960.webp",
+        "bytes": 92084
+      },
+      {
+        "name": "http://127.0.0.1:3002/media/horizonte-960.webp",
+        "bytes": 130314
+      },
+      {
+        "name": "http://127.0.0.1:3002/assets/fonts/manrope.woff2",
+        "bytes": 24832
+      },
+      {
+        "name": "http://127.0.0.1:3002/media/material-960.webp",
+        "bytes": 205542
+      }
+    ]
+  },
+  {
+    "name": "journey-a",
+    "width": 1440,
+    "errors": [],
+    "canvas": 0,
+    "overflow": false,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:3002/media/terrain-1280.webp",
+        "bytes": 226314
+      },
+      {
+        "name": "http://127.0.0.1:3002/media/pavilion-1280.webp",
+        "bytes": 223546
+      },
+      {
+        "name": "http://127.0.0.1:3002/assets/fonts/manrope.woff2",
+        "bytes": 24832
+      }
+    ]
+  },
+  {
+    "name": "journey-a",
+    "width": 390,
+    "errors": [],
+    "canvas": 0,
+    "overflow": false,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:3002/media/terrain-1280.webp",
+        "bytes": 226314
+      },
+      {
+        "name": "http://127.0.0.1:3002/media/pavilion-1280.webp",
+        "bytes": 223546
+      },
+      {
+        "name": "http://127.0.0.1:3002/assets/fonts/manrope.woff2",
+        "bytes": 24832
+      }
+    ]
+  },
+  {
+    "name": "journey-b",
+    "width": 1440,
+    "errors": [],
+    "canvas": 1,
+    "overflow": false,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:3002/media/terrain-1280.webp",
+        "bytes": 226314
+      },
+      {
+        "name": "http://127.0.0.1:3002/media/pavilion-1280.webp",
+        "bytes": 223546
+      },
+      {
+        "name": "http://127.0.0.1:3002/vendor/three.js",
+        "bytes": 659200
+      },
+      {
+        "name": "http://127.0.0.1:3002/assets/fonts/manrope.woff2",
+        "bytes": 24832
+      },
+      {
+        "name": "http://127.0.0.1:3002/vendor/three.core.js",
+        "bytes": 1475099
+      }
+    ]
+  },
+  {
+    "name": "journey-b",
+    "width": 390,
+    "errors": [],
+    "canvas": 1,
+    "overflow": false,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:3002/media/terrain-1280.webp",
+        "bytes": 226314
+      },
+      {
+        "name": "http://127.0.0.1:3002/media/pavilion-1280.webp",
+        "bytes": 223546
+      },
+      {
+        "name": "http://127.0.0.1:3002/vendor/three.js",
+        "bytes": 659200
+      },
+      {
+        "name": "http://127.0.0.1:3002/assets/fonts/manrope.woff2",
+        "bytes": 24832
+      },
+      {
+        "name": "http://127.0.0.1:3002/vendor/three.core.js",
+        "bytes": 1475099
+      }
+    ]
+  }
+]

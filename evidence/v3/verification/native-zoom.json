@@ -1,0 +1,12 @@
+{
+  "method": "Chrome native menu through Computer Use, then read-only DOM checks through the attached browser",
+  "initialZoom": "100%",
+  "confirmedZoom": "200%",
+  "nativeControl": "Zoom: 200 %",
+  "zoomedViewport": {"innerWidth":604,"clientWidth":597,"scrollWidth":597},
+  "journeyEnhanced": false,
+  "menu": {"opens":true,"focusInside":true},
+  "contact": {"hash":"#contacto","focused":true,"previewVisible":true,"clientWidth":597,"scrollWidth":597},
+  "restoredZoom": "100%",
+  "evidence": "Native menu and page screenshots displayed in the review session; these observations do not claim a screen-reader audit or mobile physical-device validation."
+}

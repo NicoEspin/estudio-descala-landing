@@ -1,0 +1,301 @@
+{
+  "sizes": [
+    {
+      "width": 320,
+      "height": 568,
+      "compact": true,
+      "overflow": false,
+      "panel": {
+        "top": 0,
+        "height": 568,
+        "scrollHeight": 568
+      },
+      "active": "03Estructura",
+      "visible": [
+        "Estructura."
+      ]
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "compact": true,
+      "overflow": false,
+      "panel": {
+        "top": 0,
+        "height": 740,
+        "scrollHeight": 740
+      },
+      "active": "03Estructura",
+      "visible": [
+        "Estructura."
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "compact": true,
+      "overflow": false,
+      "panel": {
+        "top": 0,
+        "height": 844,
+        "scrollHeight": 844
+      },
+      "active": "03Estructura",
+      "visible": [
+        "Estructura."
+      ]
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "compact": true,
+      "overflow": false,
+      "panel": {
+        "top": 0,
+        "height": 932,
+        "scrollHeight": 932
+      },
+      "active": "03Estructura",
+      "visible": [
+        "Estructura."
+      ]
+    },
+    {
+      "width": 700,
+      "height": 900,
+      "compact": true,
+      "overflow": false,
+      "panel": {
+        "top": 0,
+        "height": 900,
+        "scrollHeight": 900
+      },
+      "active": "03Estructura",
+      "visible": [
+        "Estructura."
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "compact": true,
+      "overflow": false,
+      "panel": {
+        "top": 0,
+        "height": 1024,
+        "scrollHeight": 1024
+      },
+      "active": "03Estructura",
+      "visible": [
+        "Estructura."
+      ]
+    },
+    {
+      "width": 900,
+      "height": 900,
+      "compact": true,
+      "overflow": false,
+      "panel": {
+        "top": 0,
+        "height": 900,
+        "scrollHeight": 900
+      },
+      "active": "03Estructura",
+      "visible": [
+        "Estructura."
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "compact": false,
+      "overflow": false,
+      "panel": {
+        "top": 0,
+        "height": 0,
+        "scrollHeight": 0
+      },
+      "active": "03Estructura",
+      "visible": [
+        "Territorio.",
+        "Geometría.",
+        "Estructura.",
+        "Materia.",
+        "Habitar."
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "compact": false,
+      "overflow": false,
+      "panel": {
+        "top": 0,
+        "height": 0,
+        "scrollHeight": 0
+      },
+      "active": "03Estructura",
+      "visible": [
+        "Territorio.",
+        "Geometría.",
+        "Estructura.",
+        "Materia.",
+        "Habitar."
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "compact": false,
+      "overflow": false,
+      "panel": {
+        "top": 0,
+        "height": 0,
+        "scrollHeight": 0
+      },
+      "active": "03Estructura",
+      "visible": [
+        "Territorio.",
+        "Geometría.",
+        "Estructura.",
+        "Materia.",
+        "Habitar."
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "compact": true,
+      "overflow": false,
+      "panel": {
+        "top": 0,
+        "height": 390,
+        "scrollHeight": 390
+      },
+      "active": "03Estructura",
+      "visible": [
+        "Estructura."
+      ]
+    }
+  ],
+  "errors": [],
+  "interaction": [
+    {
+      "p": 0,
+      "label": "01 — Territorio",
+      "visible": [
+        "Territorio."
+      ],
+      "photo": "0"
+    },
+    {
+      "p": 0.25,
+      "label": "02 — Geometría",
+      "visible": [
+        "Geometría."
+      ],
+      "photo": "0"
+    },
+    {
+      "p": 0.5,
+      "label": "03 — Estructura",
+      "visible": [
+        "Estructura."
+      ],
+      "photo": "0"
+    },
+    {
+      "p": 0.75,
+      "label": "04 — Materia",
+      "visible": [
+        "Materia."
+      ],
+      "photo": "0"
+    },
+    {
+      "p": 1,
+      "label": "05 — Habitar",
+      "visible": [
+        "Habitar."
+      ],
+      "photo": "1"
+    },
+    {
+      "p": 0.75,
+      "label": "04 — Materia",
+      "visible": [
+        "Materia."
+      ],
+      "photo": "0"
+    },
+    {
+      "p": 0.5,
+      "label": "03 — Estructura",
+      "visible": [
+        "Estructura."
+      ],
+      "photo": "0"
+    },
+    {
+      "p": 0.25,
+      "label": "02 — Geometría",
+      "visible": [
+        "Geometría."
+      ],
+      "photo": "0"
+    },
+    {
+      "p": 0,
+      "label": "01 — Territorio",
+      "visible": [
+        "Territorio."
+      ],
+      "photo": "0"
+    }
+  ],
+  "navigation": {
+    "hash": "#journey-materia",
+    "current": "04Materia"
+  },
+  "reduce": {
+    "enhanced": false,
+    "steps": [
+      {
+        "inert": false,
+        "visible": "visible"
+      },
+      {
+        "inert": false,
+        "visible": "visible"
+      },
+      {
+        "inert": false,
+        "visible": "visible"
+      },
+      {
+        "inert": false,
+        "visible": "visible"
+      },
+      {
+        "inert": false,
+        "visible": "visible"
+      }
+    ]
+  },
+  "restored": true,
+  "direct": "04Materia",
+  "browsers": [
+    {
+      "name": "firefox",
+      "error": "browser.newPage: Target crashed "
+    },
+    {
+      "name": "webkit",
+      "current": "04Materia",
+      "compact": true,
+      "overflow": false
+    }
+  ],
+  "nojs": true,
+  "failures": []
+}

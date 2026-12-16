@@ -1,0 +1,146 @@
+{
+  "v1": {
+    "javascript": 160552,
+    "images": 6449296,
+    "fonts": 41128,
+    "lcp": {
+      "type": "list",
+      "items": [
+        {
+          "type": "table",
+          "headings": [
+            {
+              "key": "label",
+              "valueType": "text",
+              "label": "Subpart"
+            },
+            {
+              "key": "duration",
+              "valueType": "ms",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "subpart": "timeToFirstByte",
+              "label": "Time to first byte",
+              "duration": 6.898000122070313
+            },
+            {
+              "subpart": "elementRenderDelay",
+              "label": "Element render delay",
+              "duration": 477.9579998779297
+            }
+          ]
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-H1",
+          "path": "1,HTML,1,BODY,1,MAIN,0,SECTION,3,DIV,1,H1",
+          "selector": "main#inicio > section.hero > div.hero-copy > h1#hero-title",
+          "boundingRect": {
+            "top": 345,
+            "bottom": 561,
+            "left": 21,
+            "right": 369,
+            "width": 348,
+            "height": 216
+          },
+          "snippet": "<h1 id=\"hero-title\" data-motion=\"hero-title\">",
+          "nodeLabel": "Diseñamos\nespacios.\nConstruimos\nformas de vivir."
+        }
+      ]
+    }
+  },
+  "v2": {
+    "javascript": 202345,
+    "images": 427992,
+    "fonts": 48312,
+    "lcp": {
+      "type": "list",
+      "items": [
+        {
+          "type": "table",
+          "headings": [
+            {
+              "key": "label",
+              "valueType": "text",
+              "label": "Subpart"
+            },
+            {
+              "key": "duration",
+              "valueType": "ms",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "subpart": "timeToFirstByte",
+              "label": "Time to first byte",
+              "duration": 57.361
+            },
+            {
+              "subpart": "resourceLoadDelay",
+              "label": "Resource load delay",
+              "duration": 13.325
+            },
+            {
+              "subpart": "resourceLoadDuration",
+              "label": "Resource load duration",
+              "duration": 22.588
+            },
+            {
+              "subpart": "elementRenderDelay",
+              "label": "Element render delay",
+              "duration": 223.759
+            }
+          ]
+        },
+        {
+          "type": "node",
+          "lhId": "page-2-IMG",
+          "path": "1,HTML,1,BODY,6,MAIN,0,DIV,0,SECTION,1,FIGURE,0,DIV,0,DIV,0,DIV,0,IMG",
+          "selector": "div.media-window > div.media-parallax > div.media-hover > img",
+          "boundingRect": {
+            "top": 311,
+            "bottom": 646,
+            "left": 60,
+            "right": 368,
+            "width": 308,
+            "height": 335
+          },
+          "snippet": "<img alt=\"Pabellón conceptual de piedra, hormigón y madera frente a las sierras de C…\" decoding=\"async\" data-nimg=\"fill\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px;\" sizes=\"(max-width: 359px) 84vw, (max-width: 700px) 79vw, 70vw\" srcset=\"/images/v2/pavilion-480.webp 480w, /images/v2/pavilion-640.webp 640w, /ima…\" src=\"http://127.0.0.1:3001/images/v2/pavilion-640.webp\">",
+          "nodeLabel": "Pabellón conceptual de piedra, hormigón y madera frente a las sierras de Córdoba"
+        }
+      ]
+    }
+  },
+  "gsap.min.js": {
+    "gzip": 28561
+  },
+  "ScrollTrigger.min.js": {
+    "gzip": 18031
+  },
+  "trace": {
+    "Paint": {
+      "count": 1184,
+      "totalMs": 158.3669999999998,
+      "maxMs": 0.723
+    },
+    "Layout": {
+      "count": 111,
+      "totalMs": 51.50899999999998,
+      "maxMs": 1.083
+    },
+    "UpdateLayoutTree": {
+      "count": 541,
+      "totalMs": 87.33100000000006,
+      "maxMs": 0.738
+    },
+    "CompositeLayers": {
+      "count": 0,
+      "totalMs": 0,
+      "maxMs": 0
+    }
+  }
+}

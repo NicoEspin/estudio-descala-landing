@@ -1,0 +1,52 @@
+{
+  "baseline-v3": {
+    "Script": 203644,
+    "Image": 223566,
+    "Font": 47216,
+    "Document": 19864,
+    "Stylesheet": 14665,
+    "images": [
+      {
+        "url": "http://localhost:3004/images/v2/pavilion-640.webp",
+        "transfer": 56876
+      },
+      {
+        "url": "http://localhost:3004/images/v2/material-480.webp",
+        "transfer": 59084
+      },
+      {
+        "url": "http://localhost:3004/images/v2/interior-640.webp",
+        "transfer": 55264
+      },
+      {
+        "url": "http://localhost:3004/images/v2/patio-640.webp",
+        "transfer": 52342
+      }
+    ]
+  },
+  "final": {
+    "Script": 204221,
+    "Image": 223566,
+    "Font": 47216,
+    "Document": 19681,
+    "Stylesheet": 15692,
+    "images": [
+      {
+        "url": "http://localhost:3004/images/v2/pavilion-640.webp",
+        "transfer": 56876
+      },
+      {
+        "url": "http://localhost:3004/images/v2/material-480.webp",
+        "transfer": 59084
+      },
+      {
+        "url": "http://localhost:3004/images/v2/interior-640.webp",
+        "transfer": 55264
+      },
+      {
+        "url": "http://localhost:3004/images/v2/patio-640.webp",
+        "transfer": 52342
+      }
+    ]
+  }
+}

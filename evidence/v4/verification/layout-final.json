@@ -1,0 +1,62 @@
+[
+  {
+    "width": 320,
+    "client": 320,
+    "scroll": 305,
+    "titleEnd": 210.765625,
+    "photoTop": 221.75,
+    "pass": true
+  },
+  {
+    "width": 360,
+    "client": 360,
+    "scroll": 345,
+    "titleEnd": 217.9375,
+    "photoTop": 227.46875,
+    "pass": true
+  },
+  {
+    "width": 390,
+    "client": 390,
+    "scroll": 375,
+    "titleEnd": 222.265625,
+    "photoTop": 231.765625,
+    "pass": true
+  },
+  {
+    "width": 430,
+    "client": 430,
+    "scroll": 415,
+    "titleEnd": 228.84375,
+    "photoTop": 237.484375,
+    "pass": true
+  },
+  {
+    "width": 600,
+    "client": 600,
+    "scroll": 585,
+    "titleEnd": 256.796875,
+    "photoTop": 261.796875,
+    "pass": true
+  },
+  {
+    "width": 604,
+    "client": 604,
+    "scroll": 589,
+    "titleEnd": 257.46875,
+    "photoTop": 262.359375,
+    "pass": true
+  },
+  {
+    "width": 700,
+    "client": 700,
+    "scroll": 685,
+    "titleEnd": 273.140625,
+    "photoTop": 276.09375,
+    "pass": true
+  },
+  {
+    "name": "caption starts at left",
+    "pass": true
+  }
+]

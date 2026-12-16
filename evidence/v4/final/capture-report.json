@@ -1,0 +1,270 @@
+[
+  {
+    "width": 1440,
+    "height": 900,
+    "segments": [
+      {
+        "name": "hero",
+        "from": 0.146,
+        "to": 2.836
+      },
+      {
+        "name": "hero-manifesto",
+        "from": 2.87,
+        "to": 11.954
+      },
+      {
+        "name": "mirada",
+        "from": 11.954,
+        "to": 12.854
+      },
+      {
+        "name": "proyectos",
+        "from": 12.854,
+        "to": 22.337
+      },
+      {
+        "name": "servicios",
+        "from": 22.337,
+        "to": 23.198
+      },
+      {
+        "name": "recorrido",
+        "from": 23.198,
+        "to": 34.442
+      },
+      {
+        "name": "estudio",
+        "from": 34.442,
+        "to": 35.299
+      },
+      {
+        "name": "preguntas",
+        "from": 35.299,
+        "to": 36.185
+      },
+      {
+        "name": "contacto",
+        "from": 36.185,
+        "to": 37.249
+      },
+      {
+        "name": "route-transition",
+        "from": 37.249,
+        "to": 39.251
+      },
+      {
+        "name": "continuous-tour",
+        "from": 39.26,
+        "to": 46.437
+      }
+    ],
+    "errors": [],
+    "resources": [
+      {
+        "name": "http://localhost:3004/_next/static/media/manrope-s.p.3mbsihvb8fg7z.woff2",
+        "transfer": 0,
+        "decoded": 24532
+      },
+      {
+        "name": "http://localhost:3004/images/v2/horizonte-1536.webp",
+        "transfer": 213398,
+        "decoded": 213098
+      },
+      {
+        "name": "http://localhost:3004/_next/static/chunks/0801afw4qqkrb.js",
+        "transfer": 0,
+        "decoded": 5598
+      },
+      {
+        "name": "http://localhost:3004/_next/static/chunks/2opt-wk4bva_m.js",
+        "transfer": 0,
+        "decoded": 29206
+      },
+      {
+        "name": "http://localhost:3004/_next/static/chunks/40lz-7ihyfdiv.js",
+        "transfer": 0,
+        "decoded": 229042
+      },
+      {
+        "name": "http://localhost:3004/_next/static/chunks/20-xn0vyiorua.js",
+        "transfer": 0,
+        "decoded": 169432
+      },
+      {
+        "name": "http://localhost:3004/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+        "transfer": 0,
+        "decoded": 9974
+      },
+      {
+        "name": "http://localhost:3004/_next/static/chunks/1hi138kbajlko.js",
+        "transfer": 0,
+        "decoded": 13989
+      },
+      {
+        "name": "http://localhost:3004/_next/static/chunks/1hy79b21_txd8.js",
+        "transfer": 0,
+        "decoded": 145695
+      },
+      {
+        "name": "http://localhost:3004/images/v2/pavilion-640.webp",
+        "transfer": 56368,
+        "decoded": 56068
+      },
+      {
+        "name": "http://localhost:3004/_next/static/media/instrument-s.3_vslfxq_--4i.woff2",
+        "transfer": 0,
+        "decoded": 21032
+      },
+      {
+        "name": "http://localhost:3004/images/v2/sierras-1280.webp",
+        "transfer": 169924,
+        "decoded": 169624
+      },
+      {
+        "name": "http://localhost:3004/_next/static/chunks/1on34pkuxtz1v.js",
+        "transfer": 0,
+        "decoded": 17280
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 900,
+    "segments": [
+      {
+        "name": "hero",
+        "from": 0.103,
+        "to": 2.487
+      },
+      {
+        "name": "hero-manifesto",
+        "from": 2.52,
+        "to": 11.332
+      },
+      {
+        "name": "mirada",
+        "from": 11.332,
+        "to": 12.165
+      },
+      {
+        "name": "proyectos",
+        "from": 12.165,
+        "to": 21.47
+      },
+      {
+        "name": "servicios",
+        "from": 21.47,
+        "to": 22.294
+      },
+      {
+        "name": "recorrido",
+        "from": 22.294,
+        "to": 33.254
+      },
+      {
+        "name": "estudio",
+        "from": 33.254,
+        "to": 34.083
+      },
+      {
+        "name": "preguntas",
+        "from": 34.083,
+        "to": 34.916
+      },
+      {
+        "name": "contacto",
+        "from": 34.916,
+        "to": 35.794
+      },
+      {
+        "name": "menu",
+        "from": 35.794,
+        "to": 36.576
+      },
+      {
+        "name": "route-transition",
+        "from": 36.576,
+        "to": 38.344
+      },
+      {
+        "name": "continuous-tour",
+        "from": 38.346,
+        "to": 44.571
+      }
+    ],
+    "errors": [],
+    "resources": [
+      {
+        "name": "http://localhost:3004/_next/static/media/manrope-s.p.3mbsihvb8fg7z.woff2",
+        "transfer": 0,
+        "decoded": 24532
+      },
+      {
+        "name": "http://localhost:3004/images/v2/horizonte-640.webp",
+        "transfer": 60944,
+        "decoded": 60644
+      },
+      {
+        "name": "http://localhost:3004/_next/static/chunks/0801afw4qqkrb.js",
+        "transfer": 0,
+        "decoded": 5598
+      },
+      {
+        "name": "http://localhost:3004/_next/static/chunks/2opt-wk4bva_m.js",
+        "transfer": 0,
+        "decoded": 29206
+      },
+      {
+        "name": "http://localhost:3004/_next/static/chunks/40lz-7ihyfdiv.js",
+        "transfer": 0,
+        "decoded": 229042
+      },
+      {
+        "name": "http://localhost:3004/_next/static/chunks/20-xn0vyiorua.js",
+        "transfer": 0,
+        "decoded": 169432
+      },
+      {
+        "name": "http://localhost:3004/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+        "transfer": 0,
+        "decoded": 9974
+      },
+      {
+        "name": "http://localhost:3004/_next/static/chunks/1hi138kbajlko.js",
+        "transfer": 0,
+        "decoded": 13989
+      },
+      {
+        "name": "http://localhost:3004/_next/static/chunks/1hy79b21_txd8.js",
+        "transfer": 0,
+        "decoded": 145695
+      },
+      {
+        "name": "http://localhost:3004/images/v2/horizonte-320.webp",
+        "transfer": 16476,
+        "decoded": 16176
+      },
+      {
+        "name": "http://localhost:3004/_next/static/media/instrument-s.3_vslfxq_--4i.woff2",
+        "transfer": 0,
+        "decoded": 21032
+      },
+      {
+        "name": "http://localhost:3004/images/v2/sierras-640.webp",
+        "transfer": 44956,
+        "decoded": 44656
+      },
+      {
+        "name": "http://localhost:3004/_next/static/chunks/1on34pkuxtz1v.js",
+        "transfer": 0,
+        "decoded": 17280
+      },
+      {
+        "name": "http://localhost:3004/images/v2/pavilion-480.webp",
+        "transfer": 300,
+        "decoded": 30412
+      }
+    ]
+  }
+]

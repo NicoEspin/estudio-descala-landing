@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Journey local headless frame intervals, no CPU throttling",
+    "p50": 5.599999999999909,
+    "p95": 5.600000000000364,
+    "count": 583,
+    "over50": 0,
+    "longTasks": []
+  },
+  {
+    "width": 320,
+    "client": 320,
+    "scroll": 305,
+    "body": 305,
+    "enhanced": false
+  },
+  {
+    "width": 360,
+    "client": 360,
+    "scroll": 345,
+    "body": 345,
+    "enhanced": false
+  },
+  {
+    "width": 390,
+    "client": 390,
+    "scroll": 375,
+    "body": 375,
+    "enhanced": false
+  },
+  {
+    "width": 430,
+    "client": 430,
+    "scroll": 415,
+    "body": 415,
+    "enhanced": false
+  },
+  {
+    "width": 700,
+    "client": 700,
+    "scroll": 685,
+    "body": 685,
+    "enhanced": false
+  },
+  {
+    "width": 768,
+    "client": 768,
+    "scroll": 753,
+    "body": 753,
+    "enhanced": false
+  },
+  {
+    "width": 900,
+    "client": 900,
+    "scroll": 885,
+    "body": 885,
+    "enhanced": false
+  },
+  {
+    "width": 1024,
+    "client": 1024,
+    "scroll": 1009,
+    "body": 1009,
+    "enhanced": true
+  },
+  {
+    "width": 1440,
+    "client": 1440,
+    "scroll": 1425,
+    "body": 1425,
+    "enhanced": true
+  },
+  {
+    "width": 1920,
+    "client": 1920,
+    "scroll": 1905,
+    "body": 1905,
+    "enhanced": true
+  }
+]

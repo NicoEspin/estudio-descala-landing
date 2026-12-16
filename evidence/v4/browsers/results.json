@@ -1,0 +1,989 @@
+[
+  {
+    "name": "chromium",
+    "version": "159.0.8154.6",
+    "capabilities": {
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "viewTransition": true,
+      "clip": true,
+      "modal": true,
+      "pointer": true
+    },
+    "checks": [
+      {
+        "name": "320 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "320 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "320 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "360 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "360 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "360 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "390 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "390 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "390 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "430 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "430 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "430 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "700 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "700 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "700 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "768 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "768 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "768 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "900 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "900 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "900 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "1024 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "1024 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "1024 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "1440 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "1440 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "1440 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "1920 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "1920 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "1920 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "journey 0",
+        "pass": true
+      },
+      {
+        "name": "journey 0.1",
+        "pass": true
+      },
+      {
+        "name": "journey 0.25",
+        "pass": true
+      },
+      {
+        "name": "journey 0.4",
+        "pass": true
+      },
+      {
+        "name": "journey 0.5",
+        "pass": true
+      },
+      {
+        "name": "journey 0.6",
+        "pass": true
+      },
+      {
+        "name": "journey 0.75",
+        "pass": true
+      },
+      {
+        "name": "journey 0.9",
+        "pass": true
+      },
+      {
+        "name": "journey 1",
+        "pass": true
+      },
+      {
+        "name": "journey 0.75",
+        "pass": true
+      },
+      {
+        "name": "journey 0.5",
+        "pass": true
+      },
+      {
+        "name": "journey 0.25",
+        "pass": true
+      },
+      {
+        "name": "journey 0",
+        "pass": true
+      },
+      {
+        "name": "desktop caption stable",
+        "pass": true,
+        "detail": {
+          "before": 3110.171875,
+          "after": 3110.171875
+        }
+      },
+      {
+        "name": "rapid detail",
+        "pass": true
+      },
+      {
+        "name": "dynamic reduce",
+        "pass": true
+      },
+      {
+        "name": "reduce detail immediate",
+        "pass": true
+      },
+      {
+        "name": "dialog modal",
+        "pass": true
+      },
+      {
+        "name": "menu focus 0",
+        "pass": true
+      },
+      {
+        "name": "menu focus 1",
+        "pass": true
+      },
+      {
+        "name": "menu focus 2",
+        "pass": true
+      },
+      {
+        "name": "menu focus 3",
+        "pass": true
+      },
+      {
+        "name": "menu focus 4",
+        "pass": true
+      },
+      {
+        "name": "menu focus 5",
+        "pass": true
+      },
+      {
+        "name": "menu focus 6",
+        "pass": true
+      },
+      {
+        "name": "menu focus 7",
+        "pass": true
+      },
+      {
+        "name": "menu focus 8",
+        "pass": true
+      },
+      {
+        "name": "menu focus 9",
+        "pass": true
+      },
+      {
+        "name": "Escape focus",
+        "pass": true
+      },
+      {
+        "name": "scroll restored",
+        "pass": true
+      },
+      {
+        "name": "active menu chapter",
+        "pass": true
+      },
+      {
+        "name": "anchor focus",
+        "pass": true
+      },
+      {
+        "name": "local preview",
+        "pass": true
+      },
+      {
+        "name": "casa-entre-sierras direct",
+        "pass": true
+      },
+      {
+        "name": "casa-entre-sierras overflow",
+        "pass": true
+      },
+      {
+        "name": "casa-entre-sierras reload",
+        "pass": true
+      },
+      {
+        "name": "patio-de-luz direct",
+        "pass": true
+      },
+      {
+        "name": "patio-de-luz overflow",
+        "pass": true
+      },
+      {
+        "name": "patio-de-luz reload",
+        "pass": true
+      },
+      {
+        "name": "casa-del-horizonte direct",
+        "pass": true
+      },
+      {
+        "name": "casa-del-horizonte overflow",
+        "pass": true
+      },
+      {
+        "name": "casa-del-horizonte reload",
+        "pass": true
+      },
+      {
+        "name": "Back",
+        "pass": true
+      },
+      {
+        "name": "no JS",
+        "pass": true
+      },
+      {
+        "name": "media failure",
+        "pass": true
+      },
+      {
+        "name": "no POST",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "no errors",
+        "pass": true,
+        "detail": []
+      }
+    ],
+    "errors": [],
+    "posts": []
+  },
+  {
+    "name": "firefox",
+    "version": "162.0",
+    "capabilities": {
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+      "viewTransition": true,
+      "clip": true,
+      "modal": true,
+      "pointer": true
+    },
+    "checks": [
+      {
+        "name": "320 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "320 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "320 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "360 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "360 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "360 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "390 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "390 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "390 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "430 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "430 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "430 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "700 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "700 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "700 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "768 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "768 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "768 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "900 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "900 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "900 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "1024 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "1024 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "1024 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "1440 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "1440 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "1440 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "1920 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "1920 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "1920 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "journey 0",
+        "pass": true
+      },
+      {
+        "name": "journey 0.1",
+        "pass": true
+      },
+      {
+        "name": "journey 0.25",
+        "pass": true
+      },
+      {
+        "name": "journey 0.4",
+        "pass": true
+      },
+      {
+        "name": "journey 0.5",
+        "pass": true
+      },
+      {
+        "name": "journey 0.6",
+        "pass": true
+      },
+      {
+        "name": "journey 0.75",
+        "pass": true
+      },
+      {
+        "name": "journey 0.9",
+        "pass": true
+      },
+      {
+        "name": "journey 1",
+        "pass": true
+      },
+      {
+        "name": "journey 0.75",
+        "pass": true
+      },
+      {
+        "name": "journey 0.5",
+        "pass": true
+      },
+      {
+        "name": "journey 0.25",
+        "pass": true
+      },
+      {
+        "name": "journey 0",
+        "pass": true
+      },
+      {
+        "name": "desktop caption stable",
+        "pass": true,
+        "detail": {
+          "before": 3116.683349609375,
+          "after": 3116.683349609375
+        }
+      },
+      {
+        "name": "rapid detail",
+        "pass": true
+      },
+      {
+        "name": "dynamic reduce",
+        "pass": true
+      },
+      {
+        "name": "reduce detail immediate",
+        "pass": true
+      },
+      {
+        "name": "dialog modal",
+        "pass": true
+      },
+      {
+        "name": "menu focus 0",
+        "pass": true
+      },
+      {
+        "name": "menu focus 1",
+        "pass": true
+      },
+      {
+        "name": "menu focus 2",
+        "pass": true
+      },
+      {
+        "name": "menu focus 3",
+        "pass": true
+      },
+      {
+        "name": "menu focus 4",
+        "pass": true
+      },
+      {
+        "name": "menu focus 5",
+        "pass": true
+      },
+      {
+        "name": "menu focus 6",
+        "pass": true
+      },
+      {
+        "name": "menu focus 7",
+        "pass": true
+      },
+      {
+        "name": "menu focus 8",
+        "pass": true
+      },
+      {
+        "name": "menu focus 9",
+        "pass": true
+      },
+      {
+        "name": "Escape focus",
+        "pass": true
+      },
+      {
+        "name": "scroll restored",
+        "pass": true
+      },
+      {
+        "name": "active menu chapter",
+        "pass": true
+      },
+      {
+        "name": "anchor focus",
+        "pass": true
+      },
+      {
+        "name": "local preview",
+        "pass": true
+      },
+      {
+        "name": "casa-entre-sierras direct",
+        "pass": true
+      },
+      {
+        "name": "casa-entre-sierras overflow",
+        "pass": true
+      },
+      {
+        "name": "casa-entre-sierras reload",
+        "pass": true
+      },
+      {
+        "name": "patio-de-luz direct",
+        "pass": true
+      },
+      {
+        "name": "patio-de-luz overflow",
+        "pass": true
+      },
+      {
+        "name": "patio-de-luz reload",
+        "pass": true
+      },
+      {
+        "name": "casa-del-horizonte direct",
+        "pass": true
+      },
+      {
+        "name": "casa-del-horizonte overflow",
+        "pass": true
+      },
+      {
+        "name": "casa-del-horizonte reload",
+        "pass": true
+      },
+      {
+        "name": "Back",
+        "pass": true
+      },
+      {
+        "name": "no JS",
+        "pass": true
+      },
+      {
+        "name": "media failure",
+        "pass": true
+      },
+      {
+        "name": "no POST",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "no errors",
+        "pass": true,
+        "detail": []
+      }
+    ],
+    "errors": [],
+    "posts": []
+  },
+  {
+    "name": "webkit",
+    "version": "27.2",
+    "capabilities": {
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "viewTransition": true,
+      "clip": true,
+      "modal": true,
+      "pointer": true
+    },
+    "checks": [
+      {
+        "name": "320 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "320 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "320 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "360 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "360 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "360 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "390 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "390 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "390 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "430 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "430 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "430 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "700 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "700 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "700 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "768 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "768 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "768 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "900 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "900 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "900 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "1024 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "1024 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "1024 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "1440 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "1440 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "1440 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "1920 proyectos overflow",
+        "pass": true
+      },
+      {
+        "name": "1920 recorrido overflow",
+        "pass": true
+      },
+      {
+        "name": "1920 contacto overflow",
+        "pass": true
+      },
+      {
+        "name": "journey 0",
+        "pass": true
+      },
+      {
+        "name": "journey 0.1",
+        "pass": true
+      },
+      {
+        "name": "journey 0.25",
+        "pass": true
+      },
+      {
+        "name": "journey 0.4",
+        "pass": true
+      },
+      {
+        "name": "journey 0.5",
+        "pass": true
+      },
+      {
+        "name": "journey 0.6",
+        "pass": true
+      },
+      {
+        "name": "journey 0.75",
+        "pass": true
+      },
+      {
+        "name": "journey 0.9",
+        "pass": true
+      },
+      {
+        "name": "journey 1",
+        "pass": true
+      },
+      {
+        "name": "journey 0.75",
+        "pass": true
+      },
+      {
+        "name": "journey 0.5",
+        "pass": true
+      },
+      {
+        "name": "journey 0.25",
+        "pass": true
+      },
+      {
+        "name": "journey 0",
+        "pass": true
+      },
+      {
+        "name": "desktop caption stable",
+        "pass": true,
+        "detail": {
+          "before": 3116.625,
+          "after": 3116.625
+        }
+      },
+      {
+        "name": "rapid detail",
+        "pass": true
+      },
+      {
+        "name": "dynamic reduce",
+        "pass": true
+      },
+      {
+        "name": "reduce detail immediate",
+        "pass": true
+      },
+      {
+        "name": "dialog modal",
+        "pass": true
+      },
+      {
+        "name": "menu focus 0",
+        "pass": true
+      },
+      {
+        "name": "menu focus 1",
+        "pass": true
+      },
+      {
+        "name": "menu focus 2",
+        "pass": true
+      },
+      {
+        "name": "menu focus 3",
+        "pass": true
+      },
+      {
+        "name": "menu focus 4",
+        "pass": true
+      },
+      {
+        "name": "menu focus 5",
+        "pass": true
+      },
+      {
+        "name": "menu focus 6",
+        "pass": true
+      },
+      {
+        "name": "menu focus 7",
+        "pass": true
+      },
+      {
+        "name": "menu focus 8",
+        "pass": true
+      },
+      {
+        "name": "menu focus 9",
+        "pass": true
+      },
+      {
+        "name": "Escape focus",
+        "pass": true
+      },
+      {
+        "name": "scroll restored",
+        "pass": true
+      },
+      {
+        "name": "active menu chapter",
+        "pass": true
+      },
+      {
+        "name": "anchor focus",
+        "pass": true
+      },
+      {
+        "name": "local preview",
+        "pass": true
+      },
+      {
+        "name": "casa-entre-sierras direct",
+        "pass": true
+      },
+      {
+        "name": "casa-entre-sierras overflow",
+        "pass": true
+      },
+      {
+        "name": "casa-entre-sierras reload",
+        "pass": true
+      },
+      {
+        "name": "patio-de-luz direct",
+        "pass": true
+      },
+      {
+        "name": "patio-de-luz overflow",
+        "pass": true
+      },
+      {
+        "name": "patio-de-luz reload",
+        "pass": true
+      },
+      {
+        "name": "casa-del-horizonte direct",
+        "pass": true
+      },
+      {
+        "name": "casa-del-horizonte overflow",
+        "pass": true
+      },
+      {
+        "name": "casa-del-horizonte reload",
+        "pass": true
+      },
+      {
+        "name": "Back",
+        "pass": true
+      },
+      {
+        "name": "no JS",
+        "pass": true
+      },
+      {
+        "name": "media failure",
+        "pass": true
+      },
+      {
+        "name": "no POST",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "no errors",
+        "pass": true,
+        "detail": []
+      }
+    ],
+    "errors": [],
+    "posts": []
+  }
+]

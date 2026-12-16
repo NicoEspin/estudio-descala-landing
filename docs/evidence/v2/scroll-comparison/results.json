@@ -1,0 +1,32 @@
+[
+  {
+    "mode": "native",
+    "release": 1351,
+    "settled": 1351,
+    "tailDistance": 0,
+    "home": 0,
+    "keyboard": 787,
+    "frames": {
+      "p50": 5.599999904632568,
+      "p95": 5.800000071525574,
+      "over50": 0,
+      "count": 945
+    },
+    "elapsed": 5733
+  },
+  {
+    "mode": "lenis",
+    "release": 1335,
+    "settled": 1351,
+    "tailDistance": 16,
+    "home": 0,
+    "keyboard": 787,
+    "frames": {
+      "p50": 5.599999904632568,
+      "p95": 5.800000071525574,
+      "over50": 0,
+      "count": 971
+    },
+    "elapsed": 5463
+  }
+]

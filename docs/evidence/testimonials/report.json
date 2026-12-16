@@ -1,0 +1,133 @@
+{
+  "matrix": [
+    {
+      "width": 320,
+      "viewportHeight": 740,
+      "overflow": false,
+      "height": 1057,
+      "stage": 282.0625,
+      "active": 1
+    },
+    {
+      "width": 360,
+      "viewportHeight": 740,
+      "overflow": false,
+      "height": 922,
+      "stage": 250.40625,
+      "active": 1
+    },
+    {
+      "width": 390,
+      "viewportHeight": 844,
+      "overflow": false,
+      "height": 898,
+      "stage": 265.40625,
+      "active": 1
+    },
+    {
+      "width": 430,
+      "viewportHeight": 932,
+      "overflow": false,
+      "height": 923,
+      "stage": 285.25,
+      "active": 1
+    },
+    {
+      "width": 700,
+      "viewportHeight": 900,
+      "overflow": false,
+      "height": 659,
+      "stage": 185.90625,
+      "active": 1
+    },
+    {
+      "width": 768,
+      "viewportHeight": 1024,
+      "overflow": false,
+      "height": 672,
+      "stage": 189.421875,
+      "active": 1
+    },
+    {
+      "width": 900,
+      "viewportHeight": 900,
+      "overflow": false,
+      "height": 698,
+      "stage": 208.828125,
+      "active": 1
+    },
+    {
+      "width": 1024,
+      "viewportHeight": 768,
+      "overflow": false,
+      "height": 776,
+      "stage": 227.0625,
+      "active": 1
+    },
+    {
+      "width": 1440,
+      "viewportHeight": 1000,
+      "overflow": false,
+      "height": 915,
+      "stage": 288.234375,
+      "active": 1
+    },
+    {
+      "width": 1920,
+      "viewportHeight": 1080,
+      "overflow": false,
+      "height": 965,
+      "stage": 302.203125,
+      "active": 1
+    },
+    {
+      "width": 844,
+      "viewportHeight": 390,
+      "overflow": false,
+      "height": 684,
+      "stage": 200.625,
+      "active": 1
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "next": [
+    "Siempre estuvieron atentos a cada detalle, entendieron perfectamente lo que buscaba y el resultado superó mis expectativas.Franco Gieco"
+  ],
+  "keyboard": [
+    "Pudieron diseñar la casa que habíamos soñado con mi esposaOmar Avila"
+  ],
+  "rapid": {
+    "current": "11",
+    "visible": 1,
+    "accessible": 1
+  },
+  "reduce": [
+    "Muy buena experiencia , realice lmreforma de mi negocio y salio todo perfecto! Muy satisfecho con los resultadossergio gabriel de angelo"
+  ],
+  "archive": 0,
+  "stars": 5,
+  "resized": [
+    "Muy buena experiencia , realice lmreforma de mi negocio y salio todo perfecto! Muy satisfecho con los resultadossergio gabriel de angelo"
+  ],
+  "zoom": {
+    "sectionOverflow": false,
+    "pageOverflow": true
+  },
+  "back": 3,
+  "map": {
+    "src": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5976.099162736581!2d-64.47660986605928!3d-31.402458560763865!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x942d67228945c633%3A0x974a939d0581203f!2sESTUDIO%20DE%20ARQUITECTURA%20DESCALA!5e1!3m2!1ses!2sar!4v1797428979487!5m2!1ses!2sar",
+    "loading": "lazy",
+    "title": "Ubicación de Estudio Descala en Google Maps",
+    "width": 331
+  },
+  "mapFrames": [
+    "http://127.0.0.1:3011/#testimonios",
+    "chrome-error://chromewebdata/"
+  ],
+  "nojs": {
+    "firstVisible": true,
+    "controls": false,
+    "source": "https://maps.app.goo.gl/6dGeHqFE9Tv7VGY68"
+  }
+}

@@ -1,0 +1,346 @@
+[
+  {
+    "name": "horizonte",
+    "width": 1248,
+    "height": 832,
+    "variants": [
+      {
+        "requestedWidth": 320,
+        "width": 320,
+        "height": 213,
+        "bytes": 16176
+      },
+      {
+        "requestedWidth": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 34196
+      },
+      {
+        "requestedWidth": 640,
+        "width": 640,
+        "height": 427,
+        "bytes": 60644
+      },
+      {
+        "requestedWidth": 960,
+        "width": 960,
+        "height": 640,
+        "bytes": 130014
+      },
+      {
+        "requestedWidth": 1280,
+        "width": 1248,
+        "height": 832,
+        "bytes": 213098
+      },
+      {
+        "requestedWidth": 1536,
+        "width": 1248,
+        "height": 832,
+        "bytes": 213098
+      }
+    ]
+  },
+  {
+    "name": "interior",
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      {
+        "requestedWidth": 320,
+        "width": 320,
+        "height": 213,
+        "bytes": 15084
+      },
+      {
+        "requestedWidth": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 31776
+      },
+      {
+        "requestedWidth": 640,
+        "width": 640,
+        "height": 427,
+        "bytes": 54456
+      },
+      {
+        "requestedWidth": 960,
+        "width": 960,
+        "height": 640,
+        "bytes": 120638
+      },
+      {
+        "requestedWidth": 1280,
+        "width": 1280,
+        "height": 853,
+        "bytes": 204910
+      },
+      {
+        "requestedWidth": 1536,
+        "width": 1536,
+        "height": 1024,
+        "bytes": 291074
+      }
+    ]
+  },
+  {
+    "name": "material",
+    "width": 1024,
+    "height": 1536,
+    "variants": [
+      {
+        "requestedWidth": 320,
+        "width": 320,
+        "height": 480,
+        "bytes": 26368
+      },
+      {
+        "requestedWidth": 480,
+        "width": 480,
+        "height": 720,
+        "bytes": 58276
+      },
+      {
+        "requestedWidth": 640,
+        "width": 640,
+        "height": 960,
+        "bytes": 101720
+      },
+      {
+        "requestedWidth": 960,
+        "width": 960,
+        "height": 1440,
+        "bytes": 205242
+      },
+      {
+        "requestedWidth": 1280,
+        "width": 1024,
+        "height": 1536,
+        "bytes": 241772
+      },
+      {
+        "requestedWidth": 1536,
+        "width": 1024,
+        "height": 1536,
+        "bytes": 241772
+      }
+    ]
+  },
+  {
+    "name": "patio",
+    "width": 895,
+    "height": 1120,
+    "variants": [
+      {
+        "requestedWidth": 320,
+        "width": 320,
+        "height": 400,
+        "bytes": 16380
+      },
+      {
+        "requestedWidth": 480,
+        "width": 480,
+        "height": 601,
+        "bytes": 32122
+      },
+      {
+        "requestedWidth": 640,
+        "width": 640,
+        "height": 801,
+        "bytes": 51534
+      },
+      {
+        "requestedWidth": 960,
+        "width": 895,
+        "height": 1120,
+        "bytes": 91784
+      },
+      {
+        "requestedWidth": 1280,
+        "width": 895,
+        "height": 1120,
+        "bytes": 91784
+      },
+      {
+        "requestedWidth": 1536,
+        "width": 895,
+        "height": 1120,
+        "bytes": 91784
+      }
+    ]
+  },
+  {
+    "name": "pavilion",
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      {
+        "requestedWidth": 320,
+        "width": 320,
+        "height": 213,
+        "bytes": 13666
+      },
+      {
+        "requestedWidth": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 30412
+      },
+      {
+        "requestedWidth": 640,
+        "width": 640,
+        "height": 427,
+        "bytes": 56068
+      },
+      {
+        "requestedWidth": 960,
+        "width": 960,
+        "height": 640,
+        "bytes": 128056
+      },
+      {
+        "requestedWidth": 1280,
+        "width": 1280,
+        "height": 853,
+        "bytes": 223246
+      },
+      {
+        "requestedWidth": 1536,
+        "width": 1536,
+        "height": 1024,
+        "bytes": 320268
+      }
+    ]
+  },
+  {
+    "name": "sierras",
+    "width": 1280,
+    "height": 800,
+    "variants": [
+      {
+        "requestedWidth": 320,
+        "width": 320,
+        "height": 200,
+        "bytes": 11846
+      },
+      {
+        "requestedWidth": 480,
+        "width": 480,
+        "height": 300,
+        "bytes": 26350
+      },
+      {
+        "requestedWidth": 640,
+        "width": 640,
+        "height": 400,
+        "bytes": 44656
+      },
+      {
+        "requestedWidth": 960,
+        "width": 960,
+        "height": 600,
+        "bytes": 97694
+      },
+      {
+        "requestedWidth": 1280,
+        "width": 1280,
+        "height": 800,
+        "bytes": 169624
+      },
+      {
+        "requestedWidth": 1536,
+        "width": 1280,
+        "height": 800,
+        "bytes": 169624
+      }
+    ]
+  },
+  {
+    "name": "terrain",
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      {
+        "requestedWidth": 320,
+        "width": 320,
+        "height": 213,
+        "bytes": 13946
+      },
+      {
+        "requestedWidth": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 31038
+      },
+      {
+        "requestedWidth": 640,
+        "width": 640,
+        "height": 427,
+        "bytes": 57160
+      },
+      {
+        "requestedWidth": 960,
+        "width": 960,
+        "height": 640,
+        "bytes": 129156
+      },
+      {
+        "requestedWidth": 1280,
+        "width": 1280,
+        "height": 853,
+        "bytes": 226014
+      },
+      {
+        "requestedWidth": 1536,
+        "width": 1536,
+        "height": 1024,
+        "bytes": 321910
+      }
+    ]
+  },
+  {
+    "name": "worktable",
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      {
+        "requestedWidth": 320,
+        "width": 320,
+        "height": 213,
+        "bytes": 15128
+      },
+      {
+        "requestedWidth": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 30230
+      },
+      {
+        "requestedWidth": 640,
+        "width": 640,
+        "height": 427,
+        "bytes": 49720
+      },
+      {
+        "requestedWidth": 960,
+        "width": 960,
+        "height": 640,
+        "bytes": 104634
+      },
+      {
+        "requestedWidth": 1280,
+        "width": 1280,
+        "height": 853,
+        "bytes": 169624
+      },
+      {
+        "requestedWidth": 1536,
+        "width": 1536,
+        "height": 1024,
+        "bytes": 233896
+      }
+    ]
+  }
+]

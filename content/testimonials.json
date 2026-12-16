@@ -1,0 +1,134 @@
+[
+  {
+    "id": "review-01",
+    "author": "Gustavo Ik",
+    "text": "Excelente grupo de trabajo, 10 puntos!\n+3",
+    "fragment": false
+  },
+  {
+    "id": "review-02",
+    "author": "Carlos Vizcarra",
+    "text": "Bun diseño . Trámites municipales, muy rápidos . Gente joven y seria .",
+    "fragment": true
+  },
+  {
+    "id": "review-03",
+    "author": "Agustin Vizcarra",
+    "text": "Tuve la oportunidad de hacer varios proyectos con ellos y no dudaria en volver a llamarlos para el proximo",
+    "fragment": true
+  },
+  {
+    "id": "review-04",
+    "author": "Maria Pia Casale",
+    "text": "Solo agradecerles tanta paciencia en el proceso de la construcción de mi casa! Antes durante y aun hoy después de unos meses Alan y su equipo pendientes de todas las necesidades nuestras! Es un estudio altamente recomendable! Los quiero y gracias por tanto! 🧡",
+    "fragment": true
+  },
+  {
+    "id": "review-05",
+    "author": "Franco Gieco",
+    "text": "Excelente experiencia!!!!!. Siempre estuvieron atentos a cada detalle, entendieron perfectamente lo que buscaba y el resultado superó mis expectativas. Muy profesionales y totalmente recomendables.",
+    "fragment": false
+  },
+  {
+    "id": "review-06",
+    "author": "Johana De Angelo",
+    "text": "Excelente atención, muy buenos profesionales y muy resolutivos ante cualquier necesidad! Súper recomendados!",
+    "fragment": false
+  },
+  {
+    "id": "review-07",
+    "author": "Gabriel Lopez",
+    "text": "Quiero agradecer a los arquitectos por todo el trabajo y la dedicación que le pusieron al diseño de la casa. Desde el primer momento entendieron lo que buscábamos.",
+    "fragment": true
+  },
+  {
+    "id": "review-08",
+    "author": "Omar Avila",
+    "text": "Muy profesionales con gustos actualizados y modernos.\nPudieron diseñar la casa que habíamos soñado con mi esposa y hoy están llevando el proyecto en tiempo y forma; no queda más que satisfacción por el trabajo y la paciencia que nos tienen!\nMuy recomendables",
+    "fragment": false
+  },
+  {
+    "id": "review-09",
+    "author": "sergio gabriel de angelo",
+    "text": "Muy buena experiencia , realice lmreforma de mi negocio y salio todo perfecto! Muy satisfecho con los resultados",
+    "fragment": false
+  },
+  {
+    "id": "review-10",
+    "author": "Marcelo Pavolosky",
+    "text": "Hicimos una refacción completa con el estudio y desde el primer momento nos sentimos muy acompañados. Fueron rápidos y resolutivos, en 3 meses entregaron todo en excelentes condiciones, más que agradecidos",
+    "fragment": true
+  },
+  {
+    "id": "review-11",
+    "author": "Lucas Petrucci",
+    "text": "Excelente equipo de trabajo! Muy buenos los proyectos! Alan y Manu unos genios!",
+    "fragment": false
+  },
+  {
+    "id": "review-12",
+    "author": "Martin Kedikian",
+    "text": "Excelente estudio de arquitectura. Alan siempre está predispuesto a escuchar, asesorar y encontrar la mejor solución para cada proyecto.",
+    "fragment": true
+  },
+  {
+    "id": "review-13",
+    "author": "Josefina Astegiano",
+    "text": "Gracias chicos, mi experiencia con ellos fue excelente! Súper recomendables!!",
+    "fragment": false
+  },
+  {
+    "id": "review-14",
+    "author": "Optica Duo",
+    "text": "Súper recomendables . Buenos diseños , modernos y por sobre todo son buenos profecionales",
+    "fragment": false
+  },
+  {
+    "id": "review-15",
+    "author": "Ivan Sladkay",
+    "text": "Excelentes profesionales, muy buen trato, estudio totalmente recomendable!!",
+    "fragment": false
+  },
+  {
+    "id": "review-16",
+    "author": "Agustina Donnet",
+    "text": "Excelentes profesionales! Con diseño personalizado y de calidad",
+    "fragment": false
+  },
+  {
+    "id": "review-17",
+    "author": "Juan Manuel de Wallas Agency",
+    "text": "Excelente atención y servicio muy recomendables",
+    "fragment": false
+  },
+  {
+    "id": "review-18",
+    "author": "Manuel Villafañe",
+    "text": "Un estudio que combina técnica y creatividad .",
+    "fragment": false
+  },
+  {
+    "id": "review-19",
+    "author": "SELENE TOSELLI",
+    "text": "Excelente experiencia!",
+    "fragment": false
+  },
+  {
+    "id": "review-20",
+    "author": "Leo Gomez",
+    "text": "100% recomendable !",
+    "fragment": false
+  },
+  {
+    "id": "review-21",
+    "author": "LAB",
+    "text": "Excelentes profecionales!!",
+    "fragment": false
+  },
+  {
+    "id": "review-22",
+    "author": "Luciana Foco",
+    "text": "Genios!",
+    "fragment": false
+  }
+]

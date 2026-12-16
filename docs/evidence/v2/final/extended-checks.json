@@ -1,0 +1,120 @@
+[
+  {
+    "name": "Direct stage anchor",
+    "pass": true
+  },
+  {
+    "name": "Manual last stage",
+    "pass": true
+  },
+  {
+    "name": "Reverse manual stage",
+    "pass": true
+  },
+  {
+    "name": "Modal focus 0",
+    "pass": true
+  },
+  {
+    "name": "Modal focus 1",
+    "pass": true
+  },
+  {
+    "name": "Modal focus 2",
+    "pass": true
+  },
+  {
+    "name": "Modal focus 3",
+    "pass": true
+  },
+  {
+    "name": "Modal focus 4",
+    "pass": true
+  },
+  {
+    "name": "Modal focus 5",
+    "pass": true
+  },
+  {
+    "name": "Modal focus 6",
+    "pass": true
+  },
+  {
+    "name": "Modal focus 7",
+    "pass": true
+  },
+  {
+    "name": "Modal focus 8",
+    "pass": true
+  },
+  {
+    "name": "Modal focus 9",
+    "pass": true
+  },
+  {
+    "name": "Modal focus 10",
+    "pass": true
+  },
+  {
+    "name": "Modal focus 11",
+    "pass": true
+  },
+  {
+    "name": "Resize closes menu",
+    "pass": true
+  },
+  {
+    "name": "Resize releases scroll",
+    "pass": true
+  },
+  {
+    "name": "Context preserved",
+    "pass": true
+  },
+  {
+    "name": "Context in preview",
+    "pass": true
+  },
+  {
+    "name": "No submissions",
+    "pass": true,
+    "detail": []
+  },
+  {
+    "name": "Project 320 casa-entre-sierras",
+    "pass": true,
+    "detail": {
+      "width": 320,
+      "scroll": 305
+    }
+  },
+  {
+    "name": "Project 320 patio-de-luz",
+    "pass": true,
+    "detail": {
+      "width": 320,
+      "scroll": 305
+    }
+  },
+  {
+    "name": "Project 320 casa-del-horizonte",
+    "pass": true,
+    "detail": {
+      "width": 320,
+      "scroll": 305
+    }
+  },
+  {
+    "name": "Spanish encoding",
+    "pass": true
+  },
+  {
+    "name": "Noindex",
+    "pass": true
+  },
+  {
+    "name": "Browser errors",
+    "pass": true,
+    "detail": []
+  }
+]

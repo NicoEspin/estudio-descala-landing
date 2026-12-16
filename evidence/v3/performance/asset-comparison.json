@@ -1,0 +1,168 @@
+{
+  "before": {
+    "javascript": 202487,
+    "images": 427992,
+    "fonts": 48312,
+    "models": 0,
+    "textures": 0,
+    "webgl": 0,
+    "requests": [
+      {
+        "url": "http://127.0.0.1:3001/_next/static/media/manrope-s.p.3mbsihvb8fg7z.woff2",
+        "type": "Font",
+        "bytes": 25358
+      },
+      {
+        "url": "http://127.0.0.1:3001/images/v2/pavilion-640.webp",
+        "type": "Image",
+        "bytes": 56876
+      },
+      {
+        "url": "http://127.0.0.1:3001/_next/static/chunks/0801afw4qqkrb.js",
+        "type": "Script",
+        "bytes": 2947
+      },
+      {
+        "url": "http://127.0.0.1:3001/_next/static/chunks/2opt-wk4bva_m.js",
+        "type": "Script",
+        "bytes": 8629
+      },
+      {
+        "url": "http://127.0.0.1:3001/_next/static/chunks/40lz-7ihyfdiv.js",
+        "type": "Script",
+        "bytes": 72643
+      },
+      {
+        "url": "http://127.0.0.1:3001/_next/static/chunks/20-xn0vyiorua.js",
+        "type": "Script",
+        "bytes": 47383
+      },
+      {
+        "url": "http://127.0.0.1:3001/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+        "type": "Script",
+        "bytes": 4827
+      },
+      {
+        "url": "http://127.0.0.1:3001/_next/static/chunks/1hi138kbajlko.js",
+        "type": "Script",
+        "bytes": 4430
+      },
+      {
+        "url": "http://127.0.0.1:3001/_next/static/chunks/3ba34oywgds2e.js",
+        "type": "Script",
+        "bytes": 5440
+      },
+      {
+        "url": "http://127.0.0.1:3001/_next/static/chunks/3clnhn-4xfg09.js",
+        "type": "Script",
+        "bytes": 56188
+      },
+      {
+        "url": "http://127.0.0.1:3001/_next/static/media/instrument_italic-s.1bk2-9tco4m7m.woff2",
+        "type": "Font",
+        "bytes": 22954
+      },
+      {
+        "url": "http://127.0.0.1:3001/images/v2/material-480.webp",
+        "type": "Image",
+        "bytes": 59084
+      },
+      {
+        "url": "http://127.0.0.1:3001/images/v2/pavilion-960.webp",
+        "type": "Image",
+        "bytes": 128866
+      },
+      {
+        "url": "http://127.0.0.1:3001/images/v2/patio-640.webp",
+        "type": "Image",
+        "bytes": 52342
+      },
+      {
+        "url": "http://127.0.0.1:3001/images/v2/horizonte-960.webp",
+        "type": "Image",
+        "bytes": 130824
+      }
+    ]
+  },
+  "after": {
+    "javascript": 203644,
+    "images": 223566,
+    "fonts": 47216,
+    "models": 0,
+    "textures": 0,
+    "webgl": 0,
+    "requests": [
+      {
+        "url": "http://127.0.0.1:3001/_next/static/media/manrope-s.p.3mbsihvb8fg7z.woff2",
+        "type": "Font",
+        "bytes": 25358
+      },
+      {
+        "url": "http://127.0.0.1:3001/images/v2/pavilion-640.webp",
+        "type": "Image",
+        "bytes": 56876
+      },
+      {
+        "url": "http://127.0.0.1:3001/_next/static/chunks/0801afw4qqkrb.js",
+        "type": "Script",
+        "bytes": 2947
+      },
+      {
+        "url": "http://127.0.0.1:3001/_next/static/chunks/2opt-wk4bva_m.js",
+        "type": "Script",
+        "bytes": 8629
+      },
+      {
+        "url": "http://127.0.0.1:3001/_next/static/chunks/40lz-7ihyfdiv.js",
+        "type": "Script",
+        "bytes": 72643
+      },
+      {
+        "url": "http://127.0.0.1:3001/_next/static/chunks/20-xn0vyiorua.js",
+        "type": "Script",
+        "bytes": 47383
+      },
+      {
+        "url": "http://127.0.0.1:3001/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+        "type": "Script",
+        "bytes": 4827
+      },
+      {
+        "url": "http://127.0.0.1:3001/_next/static/chunks/1hi138kbajlko.js",
+        "type": "Script",
+        "bytes": 4430
+      },
+      {
+        "url": "http://127.0.0.1:3001/_next/static/chunks/0fppeds3e54z0.js",
+        "type": "Script",
+        "bytes": 6512
+      },
+      {
+        "url": "http://127.0.0.1:3001/_next/static/chunks/2t9gxmxfhvsqc.js",
+        "type": "Script",
+        "bytes": 56273
+      },
+      {
+        "url": "http://127.0.0.1:3001/_next/static/media/instrument-s.3_vslfxq_--4i.woff2",
+        "type": "Font",
+        "bytes": 21858
+      },
+      {
+        "url": "http://127.0.0.1:3001/images/v2/material-480.webp",
+        "type": "Image",
+        "bytes": 59084
+      },
+      {
+        "url": "http://127.0.0.1:3001/images/v2/interior-640.webp",
+        "type": "Image",
+        "bytes": 55264
+      },
+      {
+        "url": "http://127.0.0.1:3001/images/v2/patio-640.webp",
+        "type": "Image",
+        "bytes": 52342
+      }
+    ]
+  },
+  "warning": "Transfer sizes observed by Lighthouse run 1. Not a complete-session media budget. No model/texture/WebGL is requested by this application."
+}

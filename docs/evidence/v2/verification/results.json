@@ -1,0 +1,211 @@
+[
+  {
+    "name": "journey 0",
+    "layers": [
+      {
+        "name": "terrain",
+        "opacity": "0.65"
+      },
+      {
+        "name": "photo",
+        "opacity": "0"
+      },
+      {
+        "name": "topography",
+        "opacity": "1"
+      },
+      {
+        "name": "plan",
+        "opacity": "0"
+      },
+      {
+        "name": "volume",
+        "opacity": "0"
+      },
+      {
+        "name": "outline",
+        "opacity": "0"
+      }
+    ]
+  },
+  {
+    "name": "journey 0.25",
+    "layers": [
+      {
+        "name": "terrain",
+        "opacity": "0.12"
+      },
+      {
+        "name": "photo",
+        "opacity": "0"
+      },
+      {
+        "name": "topography",
+        "opacity": "0.12"
+      },
+      {
+        "name": "plan",
+        "opacity": "1"
+      },
+      {
+        "name": "volume",
+        "opacity": "0"
+      },
+      {
+        "name": "outline",
+        "opacity": "0"
+      }
+    ]
+  },
+  {
+    "name": "journey 0.5",
+    "layers": [
+      {
+        "name": "terrain",
+        "opacity": "0.12"
+      },
+      {
+        "name": "photo",
+        "opacity": "0"
+      },
+      {
+        "name": "topography",
+        "opacity": "0.12"
+      },
+      {
+        "name": "plan",
+        "opacity": "0.1667"
+      },
+      {
+        "name": "volume",
+        "opacity": "0.4545"
+      },
+      {
+        "name": "outline",
+        "opacity": "0"
+      }
+    ]
+  },
+  {
+    "name": "journey 0.75",
+    "layers": [
+      {
+        "name": "terrain",
+        "opacity": "0.0825"
+      },
+      {
+        "name": "photo",
+        "opacity": "0.2941"
+      },
+      {
+        "name": "topography",
+        "opacity": "0.06"
+      },
+      {
+        "name": "plan",
+        "opacity": "0"
+      },
+      {
+        "name": "volume",
+        "opacity": "1"
+      },
+      {
+        "name": "outline",
+        "opacity": "0.8"
+      }
+    ]
+  },
+  {
+    "name": "journey 1",
+    "layers": [
+      {
+        "name": "terrain",
+        "opacity": "0"
+      },
+      {
+        "name": "photo",
+        "opacity": "1"
+      },
+      {
+        "name": "topography",
+        "opacity": "0"
+      },
+      {
+        "name": "plan",
+        "opacity": "0"
+      },
+      {
+        "name": "volume",
+        "opacity": "0"
+      },
+      {
+        "name": "outline",
+        "opacity": "0"
+      }
+    ]
+  },
+  {
+    "name": "Journey manual navigation",
+    "pass": true
+  },
+  {
+    "name": "Dialog open",
+    "pass": true
+  },
+  {
+    "name": "Scroll locked",
+    "pass": true
+  },
+  {
+    "name": "Focus restored",
+    "pass": true
+  },
+  {
+    "name": "Scroll restored",
+    "pass": true
+  },
+  {
+    "name": "Menu anchor focus",
+    "pass": true
+  },
+  {
+    "name": "Local demo preview",
+    "pass": true
+  },
+  {
+    "name": "Route casa-entre-sierras",
+    "pass": true,
+    "detail": 200
+  },
+  {
+    "name": "Route patio-de-luz",
+    "pass": true,
+    "detail": 200
+  },
+  {
+    "name": "Route casa-del-horizonte",
+    "pass": true,
+    "detail": 200
+  },
+  {
+    "name": "Reduced motion unpins journey",
+    "pass": true
+  },
+  {
+    "name": "All reduced-motion stages available",
+    "pass": true
+  },
+  {
+    "name": "Resize re-enables journey",
+    "pass": true
+  },
+  {
+    "name": "No browser errors",
+    "pass": true,
+    "detail": []
+  },
+  {
+    "name": "No JS content",
+    "pass": true
+  }
+]

@@ -1,0 +1,382 @@
+[
+  {
+    "width": 1440,
+    "height": 900,
+    "segments": [
+      {
+        "name": "hero",
+        "from": 0.532,
+        "to": 3.746
+      },
+      {
+        "name": "hero-manifesto",
+        "from": 3.781,
+        "to": 12.748
+      },
+      {
+        "name": "mirada",
+        "from": 12.748,
+        "to": 13.605
+      },
+      {
+        "name": "proyectos",
+        "from": 13.605,
+        "to": 22.986
+      },
+      {
+        "name": "servicios",
+        "from": 22.986,
+        "to": 23.824
+      },
+      {
+        "name": "recorrido",
+        "from": 23.824,
+        "to": 35.033
+      },
+      {
+        "name": "estudio",
+        "from": 35.033,
+        "to": 35.89
+      },
+      {
+        "name": "preguntas",
+        "from": 35.89,
+        "to": 36.731
+      },
+      {
+        "name": "contacto",
+        "from": 36.731,
+        "to": 37.646
+      },
+      {
+        "name": "route-transition",
+        "from": 37.646,
+        "to": 40.307
+      },
+      {
+        "name": "continuous-tour",
+        "from": 40.309,
+        "to": 46.605
+      }
+    ],
+    "errors": [],
+    "resources": [
+      {
+        "name": "http://localhost:3001/_next/static/media/manrope-s.p.3mbsihvb8fg7z.woff2",
+        "transfer": 0,
+        "decoded": 24532
+      },
+      {
+        "name": "http://localhost:3001/images/v2/horizonte-1536.webp",
+        "transfer": 213398,
+        "decoded": 213098
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0k0q_next_dist_compiled_react-dom_cjs_react-dom-client_development_0yofvq2i6hq1q.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_1t77_bvoq8q74._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0k0q_next_dist_compiled_react-dom_cjs_react-dom_development_0v0urhb3p5kny.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0k0q_next_dist_compiled_react-dom_0rdpp68scmlwc._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0k0q_next_dist_compiled_react-server-dom-turbopack_1gu3os092kb-0._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0k0q_next_dist_compiled_next-devtools_index_13hog_mtv-rs4.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0k0q_next_dist_compiled_0bai2dhzvp_ka._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0k0q_next_dist_client_0rd6g37p-kvmt._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0k0q_next_dist_1i5epalec10rh._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0zix_%40swc_helpers_cjs_0hi-e474n4mns._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/_1anvha4rlo79g._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/turbopack-_0s5vjjk_fs9r9._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/_1hq9ppfmj0x5v._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0k0q_next_dist_121v_zh9dt4n5._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/node_modules__pnpm_0h1nmhztihnb5._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/_1t7fr2884wcad._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/images/v2/horizonte-640.webp",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/images/v2/pavilion-960.webp",
+        "transfer": 300,
+        "decoded": 128056
+      },
+      {
+        "name": "http://localhost:3001/images/v2/pavilion-640.webp",
+        "transfer": 56368,
+        "decoded": 56068
+      },
+      {
+        "name": "http://localhost:3001/_next/static/media/instrument-s.3_vslfxq_--4i.woff2",
+        "transfer": 0,
+        "decoded": 21032
+      },
+      {
+        "name": "http://localhost:3001/images/v2/sierras-1280.webp",
+        "transfer": 169924,
+        "decoded": 169624
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_1mojsayzyj2p6._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/__nextjs_font/geist-latin.woff2",
+        "transfer": 0,
+        "decoded": 28356
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 900,
+    "segments": [
+      {
+        "name": "hero",
+        "from": 0.189,
+        "to": 3.153
+      },
+      {
+        "name": "hero-manifesto",
+        "from": 3.185,
+        "to": 12.035
+      },
+      {
+        "name": "mirada",
+        "from": 12.035,
+        "to": 12.864
+      },
+      {
+        "name": "proyectos",
+        "from": 12.864,
+        "to": 22.175
+      },
+      {
+        "name": "servicios",
+        "from": 22.175,
+        "to": 22.997
+      },
+      {
+        "name": "recorrido",
+        "from": 22.997,
+        "to": 33.892
+      },
+      {
+        "name": "estudio",
+        "from": 33.892,
+        "to": 34.714
+      },
+      {
+        "name": "preguntas",
+        "from": 34.714,
+        "to": 35.536
+      },
+      {
+        "name": "contacto",
+        "from": 35.536,
+        "to": 36.414
+      },
+      {
+        "name": "menu",
+        "from": 36.414,
+        "to": 37.202
+      },
+      {
+        "name": "route-transition",
+        "from": 37.202,
+        "to": 39.914
+      },
+      {
+        "name": "continuous-tour",
+        "from": 39.916,
+        "to": 46.22
+      }
+    ],
+    "errors": [
+      "Transition was aborted because of invalid state. ViewTransition opt-in disabled"
+    ],
+    "resources": [
+      {
+        "name": "http://localhost:3001/_next/static/media/manrope-s.p.3mbsihvb8fg7z.woff2",
+        "transfer": 0,
+        "decoded": 24532
+      },
+      {
+        "name": "http://localhost:3001/images/v2/horizonte-640.webp",
+        "transfer": 60944,
+        "decoded": 60644
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0k0q_next_dist_compiled_react-dom_cjs_react-dom-client_development_0yofvq2i6hq1q.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0k0q_next_dist_compiled_react-dom_cjs_react-dom_development_0v0urhb3p5kny.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0k0q_next_dist_compiled_react-dom_0rdpp68scmlwc._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_1t77_bvoq8q74._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0k0q_next_dist_compiled_react-server-dom-turbopack_1gu3os092kb-0._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0k0q_next_dist_compiled_next-devtools_index_13hog_mtv-rs4.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0k0q_next_dist_compiled_0bai2dhzvp_ka._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0k0q_next_dist_client_0rd6g37p-kvmt._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0k0q_next_dist_1i5epalec10rh._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/_1anvha4rlo79g._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/turbopack-_0s5vjjk_fs9r9._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0zix_%40swc_helpers_cjs_0hi-e474n4mns._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/_1hq9ppfmj0x5v._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/0k0q_next_dist_121v_zh9dt4n5._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/node_modules__pnpm_0h1nmhztihnb5._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/_1t7fr2884wcad._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/images/v2/pavilion-480.webp",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/images/v2/horizonte-320.webp",
+        "transfer": 16476,
+        "decoded": 16176
+      },
+      {
+        "name": "http://localhost:3001/_next/static/media/instrument-s.3_vslfxq_--4i.woff2",
+        "transfer": 0,
+        "decoded": 21032
+      },
+      {
+        "name": "http://localhost:3001/images/v2/sierras-640.webp",
+        "transfer": 44956,
+        "decoded": 44656
+      },
+      {
+        "name": "http://localhost:3001/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_1mojsayzyj2p6._.js",
+        "transfer": 300,
+        "decoded": 0
+      },
+      {
+        "name": "http://localhost:3001/__nextjs_font/geist-latin.woff2",
+        "transfer": 0,
+        "decoded": 28356
+      }
+    ]
+  }
+]

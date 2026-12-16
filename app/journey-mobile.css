@@ -1,0 +1,49 @@
+.journey-stage-panel {display:contents;}
+
+/* The compact scene uses the same SVG and timeline as the desktop scene. */
+.journey.is-compact .journey-layout {display:block;height:500svh;position:relative;}
+.journey.is-compact .journey-stage-panel {
+ position:sticky;top:0;display:flex;flex-direction:column;gap:20px;
+ height:100dvh;padding:90px 0 max(16px,env(safe-area-inset-bottom));
+ overflow-y:auto;background:#242720;
+}
+.journey.is-compact .journey-story {display:grid;order:0;flex:none;}
+.journey.is-compact .journey-story:before {display:none;}
+.journey.is-compact .journey-step,
+.journey.is-compact .journey-step:first-child,
+.journey.is-compact .journey-step:nth-child(5) {
+ grid-area:1/1;display:block;min-height:0;padding:0;border:0;
+}
+.journey.is-compact .journey-step:nth-child(5) .journey-step-copy {padding:0;}
+.journey.is-compact .journey-step-number {font-size:11px;}
+.journey.is-compact .journey-step-number:before {display:none;}
+.journey.is-compact .journey-step h3 {font-size:clamp(36px,9vw,64px);margin:12px 0 16px;}
+.journey.is-compact .journey-statement {font-size:clamp(18px,4.6vw,23px);line-height:1.35;margin-bottom:14px;}
+.journey.is-compact .journey-step-copy>p:last-child {font-size:15px;line-height:1.65;margin:0;max-width:50ch;}
+.journey.is-compact .journey-mobile-visual {display:none;}
+.journey.is-compact .journey-sticky {position:static;display:flex;flex-direction:column;order:1;flex:1;min-height:220px;gap:10px;}
+.journey.is-compact .journey-visual {flex:1;min-height:120px;position:relative;}
+.journey.is-compact .journey-visual .architectural-drawing {position:absolute;inset:0;aspect-ratio:auto;height:100%;}
+.journey.is-compact .journey-visual-caption {margin:0;font-size:10px;gap:12px;line-height:1.5;}
+.journey.is-compact .journey-navigation {margin:0;flex:none;grid-template-columns:repeat(5,minmax(0,1fr));}
+.journey.is-compact .journey-navigation a {min-height:44px;font-size:10px;gap:0;}
+
+/* Short and landscape windows keep the image beside the copy. */
+@media (min-width:600px) and (max-height:739px) {
+ .journey.is-compact .journey-stage-panel {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center;gap:28px;}
+ .journey.is-compact .journey-sticky {height:100%;min-height:180px;}
+ .journey.is-compact .journey-step h3 {font-size:36px;}
+ .journey.is-compact .journey-statement {font-size:18px;}
+}
+/* Preserve the common framing of terrain, drawing and pavilion at every ratio. */
+.journey.is-compact .journey-visual {container-type:size;}
+.journey.is-compact .journey-visual .architectural-drawing {inset:auto;left:50%;top:50%;width:min(100%,150cqh);height:auto;aspect-ratio:3/2;transform:translate(-50%,-50%);}
+
+@media (max-width:599px) and (max-height:650px) {
+ .journey.is-compact .journey-stage-panel {gap:12px;padding-top:88px;}
+ .journey.is-compact .journey-sticky {min-height:180px;gap:8px;}
+ .journey.is-compact .journey-visual {min-height:90px;}
+ .journey.is-compact .journey-step h3 {margin:10px 0 12px;}
+ .journey.is-compact .journey-statement {margin-bottom:10px;}
+ .journey.is-compact .journey-step-copy>p:last-child {line-height:1.55;}
+}

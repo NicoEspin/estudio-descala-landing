@@ -1,0 +1,103 @@
+[
+  {
+    "width": 320,
+    "clientWidth": 320,
+    "scrollWidth": 305,
+    "outliers": []
+  },
+  {
+    "width": 360,
+    "clientWidth": 360,
+    "scrollWidth": 345,
+    "outliers": []
+  },
+  {
+    "width": 390,
+    "clientWidth": 390,
+    "scrollWidth": 375,
+    "outliers": []
+  },
+  {
+    "width": 430,
+    "clientWidth": 430,
+    "scrollWidth": 415,
+    "outliers": []
+  },
+  {
+    "width": 700,
+    "clientWidth": 700,
+    "scrollWidth": 685,
+    "outliers": [
+      {
+        "tag": "g",
+        "cls": "drawing-topography",
+        "right": 706
+      },
+      {
+        "tag": "path",
+        "cls": null,
+        "right": 706
+      },
+      {
+        "tag": "g",
+        "cls": "drawing-topography",
+        "right": 706
+      },
+      {
+        "tag": "path",
+        "cls": null,
+        "right": 706
+      },
+      {
+        "tag": "g",
+        "cls": "drawing-topography",
+        "right": 706
+      },
+      {
+        "tag": "path",
+        "cls": null,
+        "right": 706
+      },
+      {
+        "tag": "g",
+        "cls": "drawing-topography",
+        "right": 706
+      },
+      {
+        "tag": "path",
+        "cls": null,
+        "right": 706
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "clientWidth": 768,
+    "scrollWidth": 753,
+    "outliers": []
+  },
+  {
+    "width": 900,
+    "clientWidth": 900,
+    "scrollWidth": 885,
+    "outliers": []
+  },
+  {
+    "width": 1024,
+    "clientWidth": 1024,
+    "scrollWidth": 1009,
+    "outliers": []
+  },
+  {
+    "width": 1440,
+    "clientWidth": 1440,
+    "scrollWidth": 1425,
+    "outliers": []
+  },
+  {
+    "width": 1920,
+    "clientWidth": 1920,
+    "scrollWidth": 1905,
+    "outliers": []
+  }
+]

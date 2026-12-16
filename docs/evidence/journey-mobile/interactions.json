@@ -1,0 +1,18 @@
+{
+  "errors": [],
+  "keyboard": "05Habitar",
+  "landscape": {
+    "height": 390,
+    "scrollHeight": 390,
+    "overflow": false
+  },
+  "zoom": {
+    "scrollable": "auto",
+    "navReachable": true
+  },
+  "back": {
+    "compact": true,
+    "panels": 1,
+    "active": "05Habitar"
+  }
+}

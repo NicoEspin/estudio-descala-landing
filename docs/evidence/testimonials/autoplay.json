@@ -1,0 +1,30 @@
+{
+  "webkit": {
+    "errors": [],
+    "auto": {
+      "first": "01",
+      "second": "02",
+      "passed": true
+    },
+    "passed": true
+  },
+  "chromium": {
+    "errors": [],
+    "auto": {
+      "first": "01",
+      "second": "02",
+      "passed": true
+    },
+    "pause": {
+      "before": "02",
+      "after": "02"
+    },
+    "resumed": "03",
+    "reduce": {
+      "before": "03",
+      "after": "03",
+      "button": "Reanudar"
+    },
+    "passed": true
+  }
+}

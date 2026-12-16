@@ -1,0 +1,20 @@
+{
+  "testedZoom": 200,
+  "date": "2026-12-16",
+  "initialZoom": 100,
+  "limits": "No native screenshot exported; native observations are in the tool session. Automated 600/604 screenshots are separate evidence, not physical-device tests.",
+  "observedAt200": {
+    "scrollWidth": 597,
+    "devicePixelRatio": 2,
+    "clientWidth": 597,
+    "modalAndContactAnchor": "operational",
+    "preview": "not confirmed at native zoom",
+    "innerWidth": 604,
+    "photoTop": 218,
+    "titleBottom": 255.0859375
+  },
+  "method": "Chrome native menu through CUA",
+  "finalLayoutEvidence": "layout-final.json",
+  "correction": "Photo top now calculated from type scale; checked at widths 600 and 604 after final build",
+  "restoredZoom": 100
+}
